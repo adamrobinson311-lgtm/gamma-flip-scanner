@@ -1,2914 +1,2836 @@
 {
-  "generated": "2026-12-08T07:15:04",
-  "spy_price": 721.1400146484375,
+  "generated": "2026-12-09T06:02:28",
+  "spy_price": 724.3599853515625,
   "total_scanned": 476,
-  "successful": 227,
+  "successful": 220,
   "results": [
     {
-      "ticker": "ETR",
-      "price": 107.33,
-      "gamma_flip": 109.08,
-      "net_gamma": -1922.0,
-      "distance_pct": -1.63,
-      "above_flip": false,
-      "sector": "Utilities",
-      "market_cap": 51285188608,
-      "gamma_profile": [
-        {
-          "strike": 115.0,
-          "net_gamma_exp": -21514.94
-        }
-      ]
-    },
-    {
       "ticker": "EL",
-      "price": 113.44,
-      "gamma_flip": 116.26,
-      "net_gamma": -3983.0,
-      "distance_pct": -2.49,
-      "above_flip": false,
+      "price": 115.18,
+      "gamma_flip": 112.75,
+      "net_gamma": -3669.0,
+      "distance_pct": 2.11,
+      "above_flip": true,
       "sector": "Consumer Defensive",
-      "market_cap": 41102770176,
+      "market_cap": 41733222400,
       "gamma_profile": []
     },
     {
       "ticker": "DOW",
-      "price": 28.77,
-      "gamma_flip": 27.33,
-      "net_gamma": -27285.0,
-      "distance_pct": 5.01,
-      "above_flip": true,
-      "sector": "Basic Materials",
-      "market_cap": 20826083328,
-      "gamma_profile": []
-    },
-    {
-      "ticker": "FCX",
-      "price": 52.54,
-      "gamma_flip": 49.7,
-      "net_gamma": -20802.0,
-      "distance_pct": 5.41,
-      "above_flip": true,
-      "sector": "Basic Materials",
-      "market_cap": 75391541248,
-      "gamma_profile": []
-    },
-    {
-      "ticker": "IRM",
-      "price": 105.11,
-      "gamma_flip": 110.97,
-      "net_gamma": -4991.0,
-      "distance_pct": -5.58,
+      "price": 28.36,
+      "gamma_flip": 28.96,
+      "net_gamma": -31799.0,
+      "distance_pct": -2.12,
       "above_flip": false,
-      "sector": "Real Estate",
-      "market_cap": 31305310208,
-      "gamma_profile": [
-        {
-          "strike": 98.0,
-          "net_gamma_exp": -15950.81
-        }
-      ]
-    },
-    {
-      "ticker": "D",
-      "price": 68.82,
-      "gamma_flip": 76.52,
-      "net_gamma": -4404.0,
-      "distance_pct": -11.19,
-      "above_flip": false,
-      "sector": "Utilities",
-      "market_cap": 60531736576,
-      "gamma_profile": [
-        {
-          "strike": 72.5,
-          "net_gamma_exp": -5804.76
-        }
-      ]
+      "sector": "Basic Materials",
+      "market_cap": 20529291264,
+      "gamma_profile": []
     },
     {
       "ticker": "BDX",
-      "price": 219.91,
-      "gamma_flip": 245.0,
-      "net_gamma": -20954.0,
-      "distance_pct": -11.41,
+      "price": 214.56,
+      "gamma_flip": 224.98,
+      "net_gamma": 666866.0,
+      "distance_pct": -4.86,
       "above_flip": false,
       "sector": "Healthcare",
-      "market_cap": 59618230272,
+      "market_cap": 58167824384,
       "gamma_profile": [
         {
           "strike": 205.0,
-          "net_gamma_exp": -69.36
+          "net_gamma_exp": -0.66
         },
         {
           "strike": 215.0,
-          "net_gamma_exp": -0.31
+          "net_gamma_exp": 689775.33
         },
         {
           "strike": 225.0,
-          "net_gamma_exp": -1126.97
+          "net_gamma_exp": -1218.15
         },
         {
           "strike": 245.0,
-          "net_gamma_exp": 0.04
-        }
-      ]
-    },
-    {
-      "ticker": "ITW",
-      "price": 282.31,
-      "gamma_flip": 250.0,
-      "net_gamma": -3048.0,
-      "distance_pct": 11.44,
-      "above_flip": true,
-      "sector": "Industrials",
-      "market_cap": 80232505344,
-      "gamma_profile": [
-        {
-          "strike": 240.0,
-          "net_gamma_exp": 1451.97
-        },
-        {
-          "strike": 250.0,
           "net_gamma_exp": 0.0
         }
       ]
     },
     {
-      "ticker": "ATO",
-      "price": 172.23,
-      "gamma_flip": 195.0,
-      "net_gamma": 2277.0,
-      "distance_pct": -13.22,
+      "ticker": "COST",
+      "price": 1085.86,
+      "gamma_flip": 1175.0,
+      "net_gamma": -11685.0,
+      "distance_pct": -8.21,
       "above_flip": false,
-      "sector": "Utilities",
-      "market_cap": 29315385344,
+      "sector": "Consumer Defensive",
+      "market_cap": 481176420352,
       "gamma_profile": [
         {
-          "strike": 150.0,
-          "net_gamma_exp": 3752.04
+          "strike": 955.0,
+          "net_gamma_exp": 3065.99
         },
         {
-          "strike": 180.0,
-          "net_gamma_exp": -4107.91
-        },
-        {
-          "strike": 190.0,
-          "net_gamma_exp": 6399.42
-        },
-        {
-          "strike": 195.0,
-          "net_gamma_exp": -2322.53
+          "strike": 1175.0,
+          "net_gamma_exp": 0.0
         }
       ]
     },
     {
-      "ticker": "AZO",
-      "price": 3237.06,
-      "gamma_flip": 3730.32,
-      "net_gamma": -3810.0,
-      "distance_pct": -15.24,
-      "above_flip": false,
-      "sector": "Consumer Cyclical",
-      "market_cap": 52098347008,
-      "gamma_profile": [
-        {
-          "strike": 3530.0,
-          "net_gamma_exp": -4444.76
-        }
-      ]
-    },
-    {
-      "ticker": "BLK",
-      "price": 1134.03,
-      "gamma_flip": 945.71,
-      "net_gamma": -16531.0,
-      "distance_pct": 16.61,
-      "above_flip": true,
-      "sector": "Financial Services",
-      "market_cap": 175120793600,
-      "gamma_profile": [
-        {
-          "strike": 980.0,
-          "net_gamma_exp": 1879.62
-        }
-      ]
-    },
-    {
-      "ticker": "CMS",
-      "price": 71.67,
-      "gamma_flip": 83.65,
-      "net_gamma": -1671.0,
-      "distance_pct": -16.72,
+      "ticker": "ETR",
+      "price": 106.31,
+      "gamma_flip": 116.18,
+      "net_gamma": -4177.0,
+      "distance_pct": -9.28,
       "above_flip": false,
       "sector": "Utilities",
-      "market_cap": 22477547520,
+      "market_cap": 50797801472,
       "gamma_profile": [
         {
-          "strike": 80.0,
-          "net_gamma_exp": -6870.16
-        }
-      ]
-    },
-    {
-      "ticker": "INVH",
-      "price": 27.56,
-      "gamma_flip": 32.64,
-      "net_gamma": -18009.0,
-      "distance_pct": -18.43,
-      "above_flip": false,
-      "sector": "Real Estate",
-      "market_cap": 15939355648,
-      "gamma_profile": []
-    },
-    {
-      "ticker": "DTE",
-      "price": 138.06,
-      "gamma_flip": 111.99,
-      "net_gamma": -1829.0,
-      "distance_pct": 18.88,
-      "above_flip": true,
-      "sector": "Utilities",
-      "market_cap": 28738996224,
-      "gamma_profile": [
-        {
-          "strike": 155.0,
-          "net_gamma_exp": 6553.84
-        }
-      ]
-    },
-    {
-      "ticker": "FAST",
-      "price": 53.04,
-      "gamma_flip": 63.42,
-      "net_gamma": -27080.0,
-      "distance_pct": -19.57,
-      "above_flip": false,
-      "sector": "Industrials",
-      "market_cap": 60852871168,
-      "gamma_profile": []
-    },
-    {
-      "ticker": "GRMN",
-      "price": 286.69,
-      "gamma_flip": 344.36,
-      "net_gamma": -36196.0,
-      "distance_pct": -20.12,
-      "above_flip": false,
-      "sector": "Technology",
-      "market_cap": 55243812864,
-      "gamma_profile": [
-        {
-          "strike": 310.0,
-          "net_gamma_exp": -36030.78
+          "strike": 115.0,
+          "net_gamma_exp": -22910.79
         }
       ]
     },
     {
       "ticker": "EVRG",
-      "price": 87.11,
-      "gamma_flip": 69.27,
-      "net_gamma": -765.0,
-      "distance_pct": 20.48,
+      "price": 86.37,
+      "gamma_flip": 76.89,
+      "net_gamma": -1123.0,
+      "distance_pct": 10.98,
       "above_flip": true,
       "sector": "Utilities",
-      "market_cap": 20427003904,
+      "market_cap": 20253476864,
       "gamma_profile": [
         {
           "strike": 90.0,
-          "net_gamma_exp": -2858.32
+          "net_gamma_exp": -3025.01
+        }
+      ]
+    },
+    {
+      "ticker": "AAL",
+      "price": 11.54,
+      "gamma_flip": 10.27,
+      "net_gamma": -1850.0,
+      "distance_pct": 11.01,
+      "above_flip": true,
+      "sector": "Industrials",
+      "market_cap": 7646616576,
+      "gamma_profile": []
+    },
+    {
+      "ticker": "CVS",
+      "price": 83.31,
+      "gamma_flip": 70.92,
+      "net_gamma": -68684.0,
+      "distance_pct": 14.87,
+      "above_flip": true,
+      "sector": "Healthcare",
+      "market_cap": 106592993280,
+      "gamma_profile": []
+    },
+    {
+      "ticker": "D",
+      "price": 67.79,
+      "gamma_flip": 77.87,
+      "net_gamma": -7032.0,
+      "distance_pct": -14.87,
+      "above_flip": false,
+      "sector": "Utilities",
+      "market_cap": 59625787392,
+      "gamma_profile": [
+        {
+          "strike": 72.5,
+          "net_gamma_exp": -6346.53
+        }
+      ]
+    },
+    {
+      "ticker": "BLK",
+      "price": 1135.08,
+      "gamma_flip": 945.25,
+      "net_gamma": -16375.0,
+      "distance_pct": 16.72,
+      "above_flip": true,
+      "sector": "Financial Services",
+      "market_cap": 175282929664,
+      "gamma_profile": [
+        {
+          "strike": 980.0,
+          "net_gamma_exp": 1886.86
+        }
+      ]
+    },
+    {
+      "ticker": "DTE",
+      "price": 136.62,
+      "gamma_flip": 113.5,
+      "net_gamma": -3422.0,
+      "distance_pct": 16.92,
+      "above_flip": true,
+      "sector": "Utilities",
+      "market_cap": 28439240704,
+      "gamma_profile": [
+        {
+          "strike": 155.0,
+          "net_gamma_exp": 6063.2
+        }
+      ]
+    },
+    {
+      "ticker": "ITW",
+      "price": 284.55,
+      "gamma_flip": 235.82,
+      "net_gamma": -5431.0,
+      "distance_pct": 17.13,
+      "above_flip": true,
+      "sector": "Industrials",
+      "market_cap": 80869105664,
+      "gamma_profile": []
+    },
+    {
+      "ticker": "INVH",
+      "price": 27.53,
+      "gamma_flip": 32.67,
+      "net_gamma": -18111.0,
+      "distance_pct": -18.67,
+      "above_flip": false,
+      "sector": "Real Estate",
+      "market_cap": 15922006016,
+      "gamma_profile": []
+    },
+    {
+      "ticker": "GRMN",
+      "price": 287.05,
+      "gamma_flip": 344.41,
+      "net_gamma": -36499.0,
+      "distance_pct": -19.98,
+      "above_flip": false,
+      "sector": "Technology",
+      "market_cap": 55313182720,
+      "gamma_profile": [
+        {
+          "strike": 310.0,
+          "net_gamma_exp": -36275.93
         }
       ]
     },
     {
       "ticker": "CL",
-      "price": 98.69,
-      "gamma_flip": 118.92,
-      "net_gamma": -195366.0,
-      "distance_pct": -20.5,
+      "price": 99.05,
+      "gamma_flip": 118.87,
+      "net_gamma": -190661.0,
+      "distance_pct": -20.01,
       "above_flip": false,
       "sector": "Consumer Defensive",
-      "market_cap": 78450704384,
+      "market_cap": 78736875520,
+      "gamma_profile": []
+    },
+    {
+      "ticker": "CMS",
+      "price": 70.71,
+      "gamma_flip": 85.0,
+      "net_gamma": -2404.0,
+      "distance_pct": -20.21,
+      "above_flip": false,
+      "sector": "Utilities",
+      "market_cap": 22176468992,
+      "gamma_profile": [
+        {
+          "strike": 80.0,
+          "net_gamma_exp": -7209.0
+        }
+      ]
+    },
+    {
+      "ticker": "IVZ",
+      "price": 28.81,
+      "gamma_flip": 34.68,
+      "net_gamma": -22391.0,
+      "distance_pct": -20.37,
+      "above_flip": false,
+      "sector": "Financial Services",
+      "market_cap": 12662828032,
+      "gamma_profile": [
+        {
+          "strike": 32.0,
+          "net_gamma_exp": -19276.48
+        }
+      ]
+    },
+    {
+      "ticker": "FAST",
+      "price": 52.89,
+      "gamma_flip": 63.79,
+      "net_gamma": -28051.0,
+      "distance_pct": -20.61,
+      "above_flip": false,
+      "sector": "Industrials",
+      "market_cap": 60680777728,
       "gamma_profile": []
     },
     {
       "ticker": "BAC",
       "price": 46.54,
-      "gamma_flip": 36.87,
-      "net_gamma": -16066.0,
-      "distance_pct": 20.78,
+      "gamma_flip": 36.81,
+      "net_gamma": -15592.0,
+      "distance_pct": 20.91,
       "above_flip": true,
       "sector": "Financial Services",
       "market_cap": 321135738880,
       "gamma_profile": []
     },
     {
-      "ticker": "DHI",
-      "price": 149.0,
-      "gamma_flip": 118.02,
-      "net_gamma": -1549.0,
-      "distance_pct": 20.79,
-      "above_flip": true,
-      "sector": "Consumer Cyclical",
-      "market_cap": 39871741952,
-      "gamma_profile": []
-    },
-    {
-      "ticker": "IVZ",
-      "price": 28.61,
-      "gamma_flip": 34.7,
-      "net_gamma": -23280.0,
-      "distance_pct": -21.29,
-      "above_flip": false,
-      "sector": "Financial Services",
-      "market_cap": 12574922752,
-      "gamma_profile": [
-        {
-          "strike": 32.0,
-          "net_gamma_exp": -19918.55
-        }
-      ]
-    },
-    {
-      "ticker": "EIX",
-      "price": 63.88,
-      "gamma_flip": 77.83,
-      "net_gamma": -14989.0,
-      "distance_pct": -21.84,
-      "above_flip": false,
-      "sector": "Utilities",
-      "market_cap": 24580208640,
-      "gamma_profile": []
-    },
-    {
-      "ticker": "KEY",
-      "price": 19.05,
-      "gamma_flip": 23.22,
-      "net_gamma": -437665.0,
-      "distance_pct": -21.89,
-      "above_flip": false,
-      "sector": "Financial Services",
-      "market_cap": 20116414464,
-      "gamma_profile": []
-    },
-    {
       "ticker": "HSIC",
-      "price": 85.62,
-      "gamma_flip": 104.38,
-      "net_gamma": -262492.0,
-      "distance_pct": -21.91,
+      "price": 85.98,
+      "gamma_flip": 103.96,
+      "net_gamma": -257309.0,
+      "distance_pct": -20.91,
       "above_flip": false,
       "sector": "Healthcare",
-      "market_cap": 9464310784,
+      "market_cap": 9504104448,
       "gamma_profile": [
         {
           "strike": 75.0,
-          "net_gamma_exp": -2898.39
+          "net_gamma_exp": -2830.45
         }
       ]
     },
     {
-      "ticker": "BBY",
-      "price": 102.68,
-      "gamma_flip": 125.99,
-      "net_gamma": 1456.0,
-      "distance_pct": -22.7,
+      "ticker": "FDS",
+      "price": 338.01,
+      "gamma_flip": 413.52,
+      "net_gamma": -14970.0,
+      "distance_pct": -22.34,
       "above_flip": false,
-      "sector": "Consumer Cyclical",
-      "market_cap": 21426475008,
+      "sector": "Financial Services",
+      "market_cap": 11916766208,
+      "gamma_profile": []
+    },
+    {
+      "ticker": "EIX",
+      "price": 63.45,
+      "gamma_flip": 77.74,
+      "net_gamma": -13716.0,
+      "distance_pct": -22.52,
+      "above_flip": false,
+      "sector": "Utilities",
+      "market_cap": 24414750720,
       "gamma_profile": []
     },
     {
       "ticker": "EOG",
-      "price": 149.61,
-      "gamma_flip": 114.79,
-      "net_gamma": -93339.0,
-      "distance_pct": 23.27,
+      "price": 149.72,
+      "gamma_flip": 114.8,
+      "net_gamma": -93619.0,
+      "distance_pct": 23.32,
       "above_flip": true,
       "sector": "Energy",
-      "market_cap": 77570424832,
+      "market_cap": 77627457536,
       "gamma_profile": []
     },
     {
-      "ticker": "ACGL",
-      "price": 105.11,
-      "gamma_flip": 80.0,
-      "net_gamma": -2429.0,
-      "distance_pct": 23.89,
-      "above_flip": true,
-      "sector": "Financial Services",
-      "market_cap": 34215968768,
+      "ticker": "BBY",
+      "price": 101.75,
+      "gamma_flip": 125.76,
+      "net_gamma": 3239.0,
+      "distance_pct": -23.6,
+      "above_flip": false,
+      "sector": "Consumer Cyclical",
+      "market_cap": 21232410624,
       "gamma_profile": []
     },
     {
       "ticker": "HON",
-      "price": 230.25,
-      "gamma_flip": 286.59,
-      "net_gamma": -101471.0,
-      "distance_pct": -24.47,
+      "price": 231.7,
+      "gamma_flip": 286.43,
+      "net_gamma": -98718.0,
+      "distance_pct": -23.62,
       "above_flip": false,
       "sector": "Industrials",
-      "market_cap": 73070215168,
+      "market_cap": 73531973632,
+      "gamma_profile": []
+    },
+    {
+      "ticker": "ACGL",
+      "price": 104.79,
+      "gamma_flip": 80.0,
+      "net_gamma": -2441.0,
+      "distance_pct": 23.66,
+      "above_flip": true,
+      "sector": "Financial Services",
+      "market_cap": 34111801344,
+      "gamma_profile": []
+    },
+    {
+      "ticker": "CFG",
+      "price": 58.53,
+      "gamma_flip": 73.44,
+      "net_gamma": -25171.0,
+      "distance_pct": -25.47,
+      "above_flip": false,
+      "sector": "Financial Services",
+      "market_cap": 24535484416,
       "gamma_profile": []
     },
     {
       "ticker": "CCI",
-      "price": 85.85,
-      "gamma_flip": 107.0,
-      "net_gamma": -21309.0,
-      "distance_pct": -24.64,
+      "price": 85.16,
+      "gamma_flip": 107.23,
+      "net_gamma": -22190.0,
+      "distance_pct": -25.92,
       "above_flip": false,
       "sector": "Real Estate",
-      "market_cap": 36527558656,
+      "market_cap": 36233977856,
       "gamma_profile": [
         {
           "strike": 97.5,
-          "net_gamma_exp": -19569.87
+          "net_gamma_exp": -20015.99
         }
       ]
-    },
-    {
-      "ticker": "CFG",
-      "price": 58.35,
-      "gamma_flip": 73.52,
-      "net_gamma": -25587.0,
-      "distance_pct": -26.0,
-      "above_flip": false,
-      "sector": "Financial Services",
-      "market_cap": 24460029952,
-      "gamma_profile": []
-    },
-    {
-      "ticker": "BALL",
-      "price": 66.59,
-      "gamma_flip": 49.25,
-      "net_gamma": -7457.0,
-      "distance_pct": 26.04,
-      "above_flip": true,
-      "sector": "Consumer Cyclical",
-      "market_cap": 17332811776,
-      "gamma_profile": []
-    },
-    {
-      "ticker": "STZ",
-      "price": 146.41,
-      "gamma_flip": 185.47,
-      "net_gamma": -74333.0,
-      "distance_pct": -26.68,
-      "above_flip": false,
-      "sector": "Consumer Defensive",
-      "market_cap": 24776118272,
-      "gamma_profile": []
-    },
-    {
-      "ticker": "HUBB",
-      "price": 437.33,
-      "gamma_flip": 554.09,
-      "net_gamma": -21484.0,
-      "distance_pct": -26.7,
-      "above_flip": false,
-      "sector": "Industrials",
-      "market_cap": 23106344960,
-      "gamma_profile": [
-        {
-          "strike": 500.0,
-          "net_gamma_exp": -19847.6
-        }
-      ]
-    },
-    {
-      "ticker": "ESS",
-      "price": 274.35,
-      "gamma_flip": 199.59,
-      "net_gamma": -569.0,
-      "distance_pct": 27.25,
-      "above_flip": true,
-      "sector": "Real Estate",
-      "market_cap": 18930688000,
-      "gamma_profile": []
-    },
-    {
-      "ticker": "EMN",
-      "price": 59.84,
-      "gamma_flip": 43.4,
-      "net_gamma": -7696.0,
-      "distance_pct": 27.47,
-      "above_flip": true,
-      "sector": "Basic Materials",
-      "market_cap": 6841305088,
-      "gamma_profile": []
     },
     {
       "ticker": "FITB",
-      "price": 49.43,
-      "gamma_flip": 35.78,
-      "net_gamma": -16543.0,
-      "distance_pct": 27.61,
+      "price": 49.25,
+      "gamma_flip": 36.16,
+      "net_gamma": -18079.0,
+      "distance_pct": 26.58,
       "above_flip": true,
       "sector": "Financial Services",
-      "market_cap": 44667211776,
+      "market_cap": 44504555520,
+      "gamma_profile": [
+        {
+          "strike": 42.0,
+          "net_gamma_exp": 22533.070000000003
+        }
+      ]
+    },
+    {
+      "ticker": "EMN",
+      "price": 59.54,
+      "gamma_flip": 43.6,
+      "net_gamma": -7994.0,
+      "distance_pct": 26.77,
+      "above_flip": true,
+      "sector": "Basic Materials",
+      "market_cap": 6807007232,
       "gamma_profile": []
     },
     {
-      "ticker": "EBAY",
-      "price": 109.52,
-      "gamma_flip": 140.0,
-      "net_gamma": 12709.0,
-      "distance_pct": -27.83,
-      "above_flip": false,
-      "sector": "Consumer Cyclical",
-      "market_cap": 48079278080,
+      "ticker": "ESS",
+      "price": 274.27,
+      "gamma_flip": 199.63,
+      "net_gamma": -575.0,
+      "distance_pct": 27.21,
+      "above_flip": true,
+      "sector": "Real Estate",
+      "market_cap": 18925166592,
       "gamma_profile": []
     },
     {
       "ticker": "AJG",
-      "price": 291.02,
+      "price": 289.47,
       "gamma_flip": 210.0,
-      "net_gamma": -1280.0,
-      "distance_pct": 27.84,
+      "net_gamma": -1296.0,
+      "distance_pct": 27.45,
       "above_flip": true,
       "sector": "Financial Services",
-      "market_cap": 74621894656,
+      "market_cap": 74224451584,
       "gamma_profile": []
     },
     {
-      "ticker": "FDS",
-      "price": 327.52,
-      "gamma_flip": 419.49,
-      "net_gamma": -17306.0,
-      "distance_pct": -28.08,
+      "ticker": "HUBB",
+      "price": 433.18,
+      "gamma_flip": 553.11,
+      "net_gamma": -18054.0,
+      "distance_pct": -27.69,
       "above_flip": false,
-      "sector": "Financial Services",
-      "market_cap": 11546933248,
+      "sector": "Industrials",
+      "market_cap": 22887079936,
+      "gamma_profile": []
+    },
+    {
+      "ticker": "STZ",
+      "price": 146.05,
+      "gamma_flip": 186.65,
+      "net_gamma": -7397.0,
+      "distance_pct": -27.8,
+      "above_flip": false,
+      "sector": "Consumer Defensive",
+      "market_cap": 24715198464,
       "gamma_profile": []
     },
     {
       "ticker": "IQV",
-      "price": 263.74,
-      "gamma_flip": 188.89,
-      "net_gamma": -8077.0,
-      "distance_pct": 28.38,
+      "price": 266.06,
+      "gamma_flip": 188.85,
+      "net_gamma": -7737.0,
+      "distance_pct": 29.02,
       "above_flip": true,
       "sector": "Healthcare",
-      "market_cap": 43464351744,
+      "market_cap": 43846688768,
       "gamma_profile": []
     },
     {
-      "ticker": "CVS",
-      "price": 83.77,
-      "gamma_flip": 108.76,
-      "net_gamma": -85994.0,
-      "distance_pct": -29.83,
-      "above_flip": false,
-      "sector": "Healthcare",
-      "market_cap": 107181547520,
+      "ticker": "F",
+      "price": 11.79,
+      "gamma_flip": 8.13,
+      "net_gamma": -284319.0,
+      "distance_pct": 31.04,
+      "above_flip": true,
+      "sector": "Consumer Cyclical",
+      "market_cap": 47080034304,
       "gamma_profile": [
         {
-          "strike": 80.0,
-          "net_gamma_exp": -18008.93
+          "strike": 11.82,
+          "net_gamma_exp": 657350.18
         }
       ]
+    },
+    {
+      "ticker": "DHI",
+      "price": 144.98,
+      "gamma_flip": 99.47,
+      "net_gamma": -1184.0,
+      "distance_pct": 31.39,
+      "above_flip": true,
+      "sector": "Consumer Cyclical",
+      "market_cap": 38796005376,
+      "gamma_profile": []
     },
     {
       "ticker": "FE",
-      "price": 47.03,
-      "gamma_flip": 31.82,
-      "net_gamma": -8387.0,
-      "distance_pct": 32.34,
+      "price": 46.7,
+      "gamma_flip": 31.88,
+      "net_gamma": -8860.0,
+      "distance_pct": 31.73,
       "above_flip": true,
       "sector": "Utilities",
-      "market_cap": 27523262464,
+      "market_cap": 27330138112,
       "gamma_profile": [
         {
           "strike": 43.0,
-          "net_gamma_exp": 2387.2
+          "net_gamma_exp": 2366.83
         }
       ]
     },
     {
-      "ticker": "ED",
-      "price": 121.15,
-      "gamma_flip": 160.75,
-      "net_gamma": -11348.0,
-      "distance_pct": -32.69,
-      "above_flip": false,
-      "sector": "Utilities",
-      "market_cap": 44968943616,
+      "ticker": "IFF",
+      "price": 82.44,
+      "gamma_flip": 56.08,
+      "net_gamma": -16647.0,
+      "distance_pct": 31.97,
+      "above_flip": true,
+      "sector": "Basic Materials",
+      "market_cap": 20642258944,
+      "gamma_profile": [
+        {
+          "strike": 77.5,
+          "net_gamma_exp": 4511.32
+        }
+      ]
+    },
+    {
+      "ticker": "CSX",
+      "price": 50.78,
+      "gamma_flip": 34.18,
+      "net_gamma": -25052.0,
+      "distance_pct": 32.69,
+      "above_flip": true,
+      "sector": "Industrials",
+      "market_cap": 93607763968,
       "gamma_profile": []
     },
     {
       "ticker": "EMR",
-      "price": 163.09,
-      "gamma_flip": 108.94,
-      "net_gamma": -39956.0,
-      "distance_pct": 33.2,
+      "price": 161.98,
+      "gamma_flip": 109.01,
+      "net_gamma": -41054.0,
+      "distance_pct": 32.7,
       "above_flip": true,
       "sector": "Industrials",
-      "market_cap": 89471172608,
-      "gamma_profile": []
-    },
-    {
-      "ticker": "DAL",
-      "price": 80.61,
-      "gamma_flip": 108.14,
-      "net_gamma": -9256.0,
-      "distance_pct": -34.15,
-      "above_flip": false,
-      "sector": "Industrials",
-      "market_cap": 53034315776,
-      "gamma_profile": []
-    },
-    {
-      "ticker": "CSX",
-      "price": 51.68,
-      "gamma_flip": 33.9,
-      "net_gamma": -33347.0,
-      "distance_pct": 34.4,
-      "above_flip": true,
-      "sector": "Industrials",
-      "market_cap": 95266824192,
-      "gamma_profile": []
-    },
-    {
-      "ticker": "ADM",
-      "price": 64.76,
-      "gamma_flip": 87.37,
-      "net_gamma": -35839.0,
-      "distance_pct": -34.91,
-      "above_flip": false,
-      "sector": "Consumer Defensive",
-      "market_cap": 30820528128,
-      "gamma_profile": []
-    },
-    {
-      "ticker": "FANG",
-      "price": 180.17,
-      "gamma_flip": 115.74,
-      "net_gamma": -10520.0,
-      "distance_pct": 35.76,
-      "above_flip": true,
-      "sector": "Energy",
-      "market_cap": 50297667584,
-      "gamma_profile": []
-    },
-    {
-      "ticker": "EXPE",
-      "price": 254.49,
-      "gamma_flip": 161.72,
-      "net_gamma": -4370.0,
-      "distance_pct": 36.45,
-      "above_flip": true,
-      "sector": "Consumer Cyclical",
-      "market_cap": 30175975424,
-      "gamma_profile": []
-    },
-    {
-      "ticker": "ECL",
-      "price": 309.36,
-      "gamma_flip": 196.15,
-      "net_gamma": -1148.0,
-      "distance_pct": 36.59,
-      "above_flip": true,
-      "sector": "Basic Materials",
-      "market_cap": 86765510656,
-      "gamma_profile": []
-    },
-    {
-      "ticker": "HD",
-      "price": 352.2,
-      "gamma_flip": 481.36,
-      "net_gamma": -762.0,
-      "distance_pct": -36.67,
-      "above_flip": false,
-      "sector": "Consumer Cyclical",
-      "market_cap": 351443550208,
-      "gamma_profile": []
-    },
-    {
-      "ticker": "KDP",
-      "price": 34.78,
-      "gamma_flip": 21.76,
-      "net_gamma": -6716.0,
-      "distance_pct": 37.44,
-      "above_flip": true,
-      "sector": "Consumer Defensive",
-      "market_cap": 49652445184,
-      "gamma_profile": []
-    },
-    {
-      "ticker": "HPQ",
-      "price": 31.23,
-      "gamma_flip": 19.0,
-      "net_gamma": -9259.0,
-      "distance_pct": 39.16,
-      "above_flip": true,
-      "sector": "Technology",
-      "market_cap": 28162932736,
-      "gamma_profile": []
-    },
-    {
-      "ticker": "CSCO",
-      "price": 110.64,
-      "gamma_flip": 154.94,
-      "net_gamma": 700004.0,
-      "distance_pct": -40.04,
-      "above_flip": false,
-      "sector": "Technology",
-      "market_cap": 436192444416,
-      "gamma_profile": [
-        {
-          "strike": 114.0,
-          "net_gamma_exp": 691999.42
-        }
-      ]
-    },
-    {
-      "ticker": "HUM",
-      "price": 427.56,
-      "gamma_flip": 252.06,
-      "net_gamma": -9550.0,
-      "distance_pct": 41.05,
-      "above_flip": true,
-      "sector": "Healthcare",
-      "market_cap": 51351343104,
-      "gamma_profile": []
-    },
-    {
-      "ticker": "BMY",
-      "price": 64.69,
-      "gamma_flip": 38.0,
-      "net_gamma": -3172.0,
-      "distance_pct": 41.26,
-      "above_flip": true,
-      "sector": "Healthcare",
-      "market_cap": 132231921664,
-      "gamma_profile": []
-    },
-    {
-      "ticker": "ETN",
-      "price": 328.21,
-      "gamma_flip": 192.71,
-      "net_gamma": -1058.0,
-      "distance_pct": 41.28,
-      "above_flip": true,
-      "sector": "Industrials",
-      "market_cap": 127509577728,
-      "gamma_profile": []
-    },
-    {
-      "ticker": "IFF",
-      "price": 84.95,
-      "gamma_flip": 49.82,
-      "net_gamma": -14090.0,
-      "distance_pct": 41.35,
-      "above_flip": true,
-      "sector": "Basic Materials",
-      "market_cap": 21270738944,
-      "gamma_profile": [
-        {
-          "strike": 77.5,
-          "net_gamma_exp": 5227.63
-        }
-      ]
-    },
-    {
-      "ticker": "HAL",
-      "price": 31.29,
-      "gamma_flip": 44.25,
-      "net_gamma": -57143.0,
-      "distance_pct": -41.42,
-      "above_flip": false,
-      "sector": "Energy",
-      "market_cap": 25880782848,
-      "gamma_profile": []
-    },
-    {
-      "ticker": "ADI",
-      "price": 339.26,
-      "gamma_flip": 480.0,
-      "net_gamma": -6814.0,
-      "distance_pct": -41.48,
-      "above_flip": false,
-      "sector": "Technology",
-      "market_cap": 163752804352,
+      "market_cap": 88862228480,
       "gamma_profile": []
     },
     {
       "ticker": "GEN",
-      "price": 31.55,
-      "gamma_flip": 18.3,
-      "net_gamma": -1794.0,
-      "distance_pct": 42.0,
+      "price": 32.81,
+      "gamma_flip": 22.0,
+      "net_gamma": -6447.0,
+      "distance_pct": 32.95,
       "above_flip": true,
       "sector": "Technology",
-      "market_cap": 18717859840,
+      "market_cap": 19465390080,
       "gamma_profile": []
     },
     {
-      "ticker": "EW",
-      "price": 107.88,
-      "gamma_flip": 62.5,
-      "net_gamma": -1223.0,
-      "distance_pct": 42.07,
+      "ticker": "ED",
+      "price": 119.95,
+      "gamma_flip": 161.12,
+      "net_gamma": -11980.0,
+      "distance_pct": -34.32,
+      "above_flip": false,
+      "sector": "Utilities",
+      "market_cap": 44523520000,
+      "gamma_profile": []
+    },
+    {
+      "ticker": "EXPE",
+      "price": 251.76,
+      "gamma_flip": 162.27,
+      "net_gamma": -4554.0,
+      "distance_pct": 35.55,
       "above_flip": true,
+      "sector": "Consumer Cyclical",
+      "market_cap": 29852266496,
+      "gamma_profile": []
+    },
+    {
+      "ticker": "FANG",
+      "price": 181.09,
+      "gamma_flip": 115.81,
+      "net_gamma": -12026.0,
+      "distance_pct": 36.05,
+      "above_flip": true,
+      "sector": "Energy",
+      "market_cap": 50554503168,
+      "gamma_profile": []
+    },
+    {
+      "ticker": "ADM",
+      "price": 64.34,
+      "gamma_flip": 87.55,
+      "net_gamma": -36994.0,
+      "distance_pct": -36.07,
+      "above_flip": false,
+      "sector": "Consumer Defensive",
+      "market_cap": 30620639232,
+      "gamma_profile": []
+    },
+    {
+      "ticker": "DAL",
+      "price": 79.44,
+      "gamma_flip": 108.71,
+      "net_gamma": -9640.0,
+      "distance_pct": -36.85,
+      "above_flip": false,
+      "sector": "Industrials",
+      "market_cap": 52264562688,
+      "gamma_profile": []
+    },
+    {
+      "ticker": "BMY",
+      "price": 62.08,
+      "gamma_flip": 85.0,
+      "net_gamma": -2155.0,
+      "distance_pct": -36.92,
+      "above_flip": false,
       "sector": "Healthcare",
-      "market_cap": 62030999552,
+      "market_cap": 126896857088,
       "gamma_profile": []
     },
     {
       "ticker": "DXCM",
-      "price": 76.23,
-      "gamma_flip": 108.96,
-      "net_gamma": -17058.0,
-      "distance_pct": -42.94,
+      "price": 78.05,
+      "gamma_flip": 108.52,
+      "net_gamma": -15185.0,
+      "distance_pct": -39.04,
       "above_flip": false,
       "sector": "Healthcare",
-      "market_cap": 28430049280,
+      "market_cap": 29108819968,
       "gamma_profile": []
     },
     {
-      "ticker": "COST",
-      "price": 1096.73,
-      "gamma_flip": 613.35,
-      "net_gamma": -124.0,
-      "distance_pct": 44.07,
-      "above_flip": true,
-      "sector": "Consumer Defensive",
-      "market_cap": 485993250816,
-      "gamma_profile": [
-        {
-          "strike": 955.0,
-          "net_gamma_exp": 1589.3
-        },
-        {
-          "strike": 1175.0,
-          "net_gamma_exp": 0.16
-        }
-      ]
+      "ticker": "AKAM",
+      "price": 113.62,
+      "gamma_flip": 158.77,
+      "net_gamma": -2089.0,
+      "distance_pct": -39.74,
+      "above_flip": false,
+      "sector": "Technology",
+      "market_cap": 16387318784,
+      "gamma_profile": []
     },
     {
-      "ticker": "DD",
-      "price": 157.46,
-      "gamma_flip": 87.44,
-      "net_gamma": -46461.0,
-      "distance_pct": 44.47,
+      "ticker": "HAL",
+      "price": 31.54,
+      "gamma_flip": 44.3,
+      "net_gamma": -58889.0,
+      "distance_pct": -40.46,
+      "above_flip": false,
+      "sector": "Energy",
+      "market_cap": 26087565312,
+      "gamma_profile": []
+    },
+    {
+      "ticker": "ECL",
+      "price": 309.57,
+      "gamma_flip": 181.84,
+      "net_gamma": -663.0,
+      "distance_pct": 41.26,
       "above_flip": true,
       "sector": "Basic Materials",
-      "market_cap": 20868542464,
+      "market_cap": 86824411136,
       "gamma_profile": []
     },
     {
-      "ticker": "CME",
-      "price": 320.22,
-      "gamma_flip": 168.74,
-      "net_gamma": -23382.0,
-      "distance_pct": 47.3,
+      "ticker": "ETN",
+      "price": 329.02,
+      "gamma_flip": 192.66,
+      "net_gamma": -1031.0,
+      "distance_pct": 41.44,
       "above_flip": true,
-      "sector": "Financial Services",
-      "market_cap": 114617589760,
-      "gamma_profile": [
-        {
-          "strike": 360.0,
-          "net_gamma_exp": -1468.14
-        }
-      ]
+      "sector": "Industrials",
+      "market_cap": 127824265216,
+      "gamma_profile": []
     },
     {
-      "ticker": "ALL",
-      "price": 267.9,
-      "gamma_flip": 139.95,
-      "net_gamma": -19233.0,
-      "distance_pct": 47.76,
+      "ticker": "EW",
+      "price": 107.05,
+      "gamma_flip": 62.5,
+      "net_gamma": -1771.0,
+      "distance_pct": 41.62,
       "above_flip": true,
-      "sector": "Financial Services",
-      "market_cap": 66291720192,
+      "sector": "Healthcare",
+      "market_cap": 61553750016,
+      "gamma_profile": []
+    },
+    {
+      "ticker": "ADI",
+      "price": 338.2,
+      "gamma_flip": 480.0,
+      "net_gamma": -6870.0,
+      "distance_pct": -41.93,
+      "above_flip": false,
+      "sector": "Technology",
+      "market_cap": 163241164800,
       "gamma_profile": []
     },
     {
       "ticker": "AXP",
-      "price": 308.43,
-      "gamma_flip": 156.89,
-      "net_gamma": -1597.0,
-      "distance_pct": 49.13,
+      "price": 309.88,
+      "gamma_flip": 176.46,
+      "net_gamma": -5051.0,
+      "distance_pct": 43.06,
       "above_flip": true,
       "sector": "Financial Services",
-      "market_cap": 206818344960,
+      "market_cap": 207790653440,
+      "gamma_profile": []
+    },
+    {
+      "ticker": "DD",
+      "price": 155.98,
+      "gamma_flip": 86.68,
+      "net_gamma": -46953.0,
+      "distance_pct": 44.43,
+      "above_flip": true,
+      "sector": "Basic Materials",
+      "market_cap": 20672393216,
+      "gamma_profile": []
+    },
+    {
+      "ticker": "BAX",
+      "price": 26.24,
+      "gamma_flip": 14.42,
+      "net_gamma": -4927.0,
+      "distance_pct": 45.05,
+      "above_flip": true,
+      "sector": "Healthcare",
+      "market_cap": 13575216128,
+      "gamma_profile": []
+    },
+    {
+      "ticker": "ALL",
+      "price": 266.73,
+      "gamma_flip": 140.59,
+      "net_gamma": -19494.0,
+      "distance_pct": 47.29,
+      "above_flip": true,
+      "sector": "Financial Services",
+      "market_cap": 66002210816,
+      "gamma_profile": []
+    },
+    {
+      "ticker": "CME",
+      "price": 322.59,
+      "gamma_flip": 165.54,
+      "net_gamma": -18381.0,
+      "distance_pct": 48.68,
+      "above_flip": true,
+      "sector": "Financial Services",
+      "market_cap": 115465887744,
+      "gamma_profile": [
+        {
+          "strike": 360.0,
+          "net_gamma_exp": -1444.31
+        }
+      ]
+    },
+    {
+      "ticker": "BA",
+      "price": 163.92,
+      "gamma_flip": 83.19,
+      "net_gamma": 12332.0,
+      "distance_pct": 49.25,
+      "above_flip": true,
+      "sector": "Industrials",
+      "market_cap": 129898389504,
+      "gamma_profile": []
+    },
+    {
+      "ticker": "DLTR",
+      "price": 149.9,
+      "gamma_flip": 75.0,
+      "net_gamma": -23428.0,
+      "distance_pct": 49.97,
+      "above_flip": true,
+      "sector": "Consumer Defensive",
+      "market_cap": 27869335552,
       "gamma_profile": []
     },
     {
       "ticker": "ADP",
-      "price": 320.56,
-      "gamma_flip": 156.17,
-      "net_gamma": -7366.0,
-      "distance_pct": 51.28,
+      "price": 321.71,
+      "gamma_flip": 154.88,
+      "net_gamma": -7497.0,
+      "distance_pct": 51.86,
       "above_flip": true,
       "sector": "Technology",
-      "market_cap": 126544076800,
+      "market_cap": 126998052864,
       "gamma_profile": [
         {
           "strike": 340.0,
-          "net_gamma_exp": -1659.79
+          "net_gamma_exp": -1646.93
+        }
+      ]
+    },
+    {
+      "ticker": "HLT",
+      "price": 375.16,
+      "gamma_flip": 174.31,
+      "net_gamma": -4647.0,
+      "distance_pct": 53.54,
+      "above_flip": true,
+      "sector": "Consumer Cyclical",
+      "market_cap": 83474735104,
+      "gamma_profile": [
+        {
+          "strike": 430.0,
+          "net_gamma_exp": 2256.21
         }
       ]
     },
     {
       "ticker": "DE",
-      "price": 661.22,
-      "gamma_flip": 312.44,
-      "net_gamma": -1574.0,
-      "distance_pct": 52.75,
+      "price": 652.69,
+      "gamma_flip": 301.67,
+      "net_gamma": -689.0,
+      "distance_pct": 53.78,
       "above_flip": true,
       "sector": "Industrials",
-      "market_cap": 178281709568,
-      "gamma_profile": []
-    },
-    {
-      "ticker": "BA",
-      "price": 164.99,
-      "gamma_flip": 76.48,
-      "net_gamma": 14080.0,
-      "distance_pct": 53.65,
-      "above_flip": true,
-      "sector": "Industrials",
-      "market_cap": 130746318848,
-      "gamma_profile": []
-    },
-    {
-      "ticker": "FTNT",
-      "price": 168.39,
-      "gamma_flip": 77.5,
-      "net_gamma": -14420.0,
-      "distance_pct": 53.98,
-      "above_flip": true,
-      "sector": "Technology",
-      "market_cap": 123717779456,
-      "gamma_profile": []
-    },
-    {
-      "ticker": "HLT",
-      "price": 370.13,
-      "gamma_flip": 167.28,
-      "net_gamma": -1146.0,
-      "distance_pct": 54.81,
-      "above_flip": true,
-      "sector": "Consumer Cyclical",
-      "market_cap": 82355535872,
+      "market_cap": 175981805568,
       "gamma_profile": []
     },
     {
       "ticker": "ANET",
-      "price": 191.2,
+      "price": 193.62,
       "gamma_flip": 84.96,
-      "net_gamma": -2989.0,
-      "distance_pct": 55.56,
+      "net_gamma": -2911.0,
+      "distance_pct": 56.12,
       "above_flip": true,
       "sector": "Technology",
-      "market_cap": 241562533888,
+      "market_cap": 244619968512,
       "gamma_profile": []
     },
     {
-      "ticker": "DLTR",
-      "price": 150.17,
-      "gamma_flip": 65.0,
-      "net_gamma": -22738.0,
-      "distance_pct": 56.72,
+      "ticker": "HUM",
+      "price": 421.05,
+      "gamma_flip": 184.72,
+      "net_gamma": -9251.0,
+      "distance_pct": 56.13,
       "above_flip": true,
-      "sector": "Consumer Defensive",
-      "market_cap": 27919534080,
+      "sector": "Healthcare",
+      "market_cap": 50569469952,
       "gamma_profile": []
     },
     {
       "ticker": "FDX",
-      "price": 309.15,
-      "gamma_flip": 133.04,
-      "net_gamma": -7338.0,
-      "distance_pct": 56.97,
+      "price": 308.09,
+      "gamma_flip": 133.24,
+      "net_gamma": -7670.0,
+      "distance_pct": 56.75,
       "above_flip": true,
       "sector": "Industrials",
-      "market_cap": 72402731008,
+      "market_cap": 72154480640,
       "gamma_profile": []
     },
     {
-      "ticker": "BAX",
-      "price": 26.98,
-      "gamma_flip": 11.39,
-      "net_gamma": -3791.0,
-      "distance_pct": 57.78,
+      "ticker": "CSCO",
+      "price": 117.01,
+      "gamma_flip": 50.31,
+      "net_gamma": 7470.0,
+      "distance_pct": 57.0,
       "above_flip": true,
-      "sector": "Healthcare",
-      "market_cap": 13958053888,
+      "sector": "Technology",
+      "market_cap": 461305872384,
       "gamma_profile": []
     },
     {
-      "ticker": "LLY",
-      "price": 1428.54,
-      "gamma_flip": 570.0,
-      "net_gamma": -2467.0,
-      "distance_pct": 60.1,
+      "ticker": "IBM",
+      "price": 286.19,
+      "gamma_flip": 450.0,
+      "net_gamma": -8392.0,
+      "distance_pct": -57.24,
+      "above_flip": false,
+      "sector": "Technology",
+      "market_cap": 270484127744,
+      "gamma_profile": [
+        {
+          "strike": 315.0,
+          "net_gamma_exp": -8391.72
+        }
+      ]
+    },
+    {
+      "ticker": "FTNT",
+      "price": 184.56,
+      "gamma_flip": 77.5,
+      "net_gamma": -12749.0,
+      "distance_pct": 58.01,
       "above_flip": true,
-      "sector": "Healthcare",
-      "market_cap": 1272464932864,
+      "sector": "Technology",
+      "market_cap": 135594352640,
       "gamma_profile": []
     },
     {
       "ticker": "C",
-      "price": 115.24,
-      "gamma_flip": 44.79,
-      "net_gamma": -19952.0,
-      "distance_pct": 61.13,
+      "price": 113.36,
+      "gamma_flip": 44.91,
+      "net_gamma": -21016.0,
+      "distance_pct": 60.38,
       "above_flip": true,
       "sector": "Financial Services",
-      "market_cap": 190745755648,
+      "market_cap": 187633975296,
       "gamma_profile": []
     },
     {
-      "ticker": "CF",
-      "price": 117.76,
-      "gamma_flip": 189.91,
-      "net_gamma": 3515.0,
-      "distance_pct": -61.27,
-      "above_flip": false,
-      "sector": "Basic Materials",
-      "market_cap": 17226512384,
-      "gamma_profile": [
-        {
-          "strike": 135.0,
-          "net_gamma_exp": 0.0
-        }
-      ]
-    },
-    {
       "ticker": "CE",
-      "price": 45.78,
-      "gamma_flip": 73.96,
-      "net_gamma": -11811.0,
-      "distance_pct": -61.56,
+      "price": 45.45,
+      "gamma_flip": 73.08,
+      "net_gamma": -7391.0,
+      "distance_pct": -60.79,
       "above_flip": false,
       "sector": "Basic Materials",
-      "market_cap": 5024480768,
+      "market_cap": 4988262912,
       "gamma_profile": []
     },
     {
       "ticker": "MMM",
-      "price": 191.08,
-      "gamma_flip": 73.21,
-      "net_gamma": -11061.0,
-      "distance_pct": 61.69,
+      "price": 191.49,
+      "gamma_flip": 73.19,
+      "net_gamma": -10953.0,
+      "distance_pct": 61.78,
       "above_flip": true,
       "sector": "Industrials",
-      "market_cap": 98736685056,
+      "market_cap": 98948546560,
       "gamma_profile": []
     },
     {
-      "ticker": "CPB",
-      "price": 23.77,
-      "gamma_flip": 40.82,
-      "net_gamma": -2061.0,
-      "distance_pct": -71.73,
+      "ticker": "FCX",
+      "price": 52.81,
+      "gamma_flip": 19.75,
+      "net_gamma": -18368.0,
+      "distance_pct": 62.6,
+      "above_flip": true,
+      "sector": "Basic Materials",
+      "market_cap": 75778973696,
+      "gamma_profile": []
+    },
+    {
+      "ticker": "CF",
+      "price": 116.58,
+      "gamma_flip": 189.9,
+      "net_gamma": 917.0,
+      "distance_pct": -62.89,
       "above_flip": false,
-      "sector": "Consumer Defensive",
-      "market_cap": 7106194944,
+      "sector": "Basic Materials",
+      "market_cap": 17053895680,
+      "gamma_profile": []
+    },
+    {
+      "ticker": "HPE",
+      "price": 47.18,
+      "gamma_flip": 17.0,
+      "net_gamma": -317.0,
+      "distance_pct": 63.97,
+      "above_flip": true,
+      "sector": "Technology",
+      "market_cap": 62088880128,
       "gamma_profile": []
     },
     {
       "ticker": "DVN",
-      "price": 43.31,
+      "price": 43.38,
       "gamma_flip": 75.0,
-      "net_gamma": -5108.0,
-      "distance_pct": -73.17,
+      "net_gamma": -5155.0,
+      "distance_pct": -72.89,
       "above_flip": false,
       "sector": "Energy",
-      "market_cap": 49361027072,
+      "market_cap": 49440808960,
       "gamma_profile": []
     },
     {
       "ticker": "GOOGL",
-      "price": 287.75,
-      "gamma_flip": 71.03,
-      "net_gamma": 478.0,
-      "distance_pct": 75.32,
+      "price": 284.55,
+      "gamma_flip": 72.17,
+      "net_gamma": 2955.0,
+      "distance_pct": 74.64,
       "above_flip": true,
       "sector": "Communication Services",
-      "market_cap": 3537598414848,
+      "market_cap": 3498257416192,
       "gamma_profile": []
     },
     {
       "ticker": "AMD",
-      "price": 428.69,
+      "price": 418.96,
       "gamma_flip": 65.0,
-      "net_gamma": 101.0,
-      "distance_pct": 84.84,
+      "net_gamma": 68.0,
+      "distance_pct": 84.49,
       "above_flip": true,
       "sector": "Technology",
-      "market_cap": 709510103040,
+      "market_cap": 693406269440,
+      "gamma_profile": []
+    },
+    {
+      "ticker": "AAPL",
+      "price": 354.05,
+      "gamma_flip": 54.91,
+      "net_gamma": -872.0,
+      "distance_pct": 84.49,
+      "above_flip": true,
+      "sector": "Technology",
+      "market_cap": 5145118638080,
       "gamma_profile": []
     },
     {
       "ticker": "GLW",
-      "price": 107.1,
-      "gamma_flip": 250.62,
-      "net_gamma": -2622.0,
-      "distance_pct": -134.01,
+      "price": 106.85,
+      "gamma_flip": 249.36,
+      "net_gamma": -1962.0,
+      "distance_pct": -133.37,
       "above_flip": false,
       "sector": "Technology",
-      "market_cap": 92256051200,
+      "market_cap": 92040708096,
       "gamma_profile": []
     },
     {
       "ticker": "AMAT",
-      "price": 312.06,
+      "price": 316.38,
       "gamma_flip": 760.0,
-      "net_gamma": 3457.0,
-      "distance_pct": -143.54,
+      "net_gamma": 3264.0,
+      "distance_pct": -140.22,
       "above_flip": false,
       "sector": "Technology",
-      "market_cap": 247650009088,
+      "market_cap": 251078361088,
       "gamma_profile": []
     },
     {
       "ticker": "APTV",
-      "price": 36.78,
+      "price": 36.36,
       "gamma_flip": 120.0,
-      "net_gamma": 3988.0,
-      "distance_pct": -226.26,
+      "net_gamma": 3799.0,
+      "distance_pct": -230.03,
       "above_flip": false,
       "sector": "Consumer Cyclical",
-      "market_cap": 7445378048,
+      "market_cap": 7360357888,
       "gamma_profile": []
     },
     {
       "ticker": "A",
-      "price": 184.95,
+      "price": 184.04,
       "gamma_flip": null,
-      "net_gamma": -1823.0,
+      "net_gamma": -1846.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Healthcare",
-      "market_cap": 52128047104,
-      "gamma_profile": []
-    },
-    {
-      "ticker": "ACN",
-      "price": 247.95,
-      "gamma_flip": null,
-      "net_gamma": 2257.0,
-      "distance_pct": null,
-      "above_flip": null,
-      "sector": "Technology",
-      "market_cap": 146473353216,
+      "market_cap": 51871563776,
       "gamma_profile": []
     },
     {
       "ticker": "ABT",
-      "price": 106.47,
+      "price": 107.67,
       "gamma_flip": null,
-      "net_gamma": 12872.0,
+      "net_gamma": 12605.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Healthcare",
-      "market_cap": 184399822848,
+      "market_cap": 186478149632,
       "gamma_profile": []
     },
     {
       "ticker": "ADBE",
-      "price": 214.91,
+      "price": 220.58,
       "gamma_flip": null,
-      "net_gamma": 1096.0,
+      "net_gamma": 1135.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Technology",
-      "market_cap": 83642974208,
+      "market_cap": 85849735168,
       "gamma_profile": []
     },
     {
       "ticker": "AFL",
-      "price": 124.88,
+      "price": 125.01,
       "gamma_flip": null,
-      "net_gamma": 1840.0,
+      "net_gamma": 1855.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Financial Services",
-      "market_cap": 61766529024,
+      "market_cap": 61830832128,
+      "gamma_profile": []
+    },
+    {
+      "ticker": "ACN",
+      "price": 251.95,
+      "gamma_flip": null,
+      "net_gamma": 2316.0,
+      "distance_pct": null,
+      "above_flip": null,
+      "sector": "Technology",
+      "market_cap": 148836302848,
       "gamma_profile": []
     },
     {
       "ticker": "APD",
-      "price": 314.03,
+      "price": 310.55,
       "gamma_flip": null,
-      "net_gamma": 14023.0,
+      "net_gamma": 6493.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Basic Materials",
-      "market_cap": 69932408832,
-      "gamma_profile": [
-        {
-          "strike": 360.0,
-          "net_gamma_exp": 7040.99
-        }
-      ]
+      "market_cap": 69157437440,
+      "gamma_profile": []
     },
     {
       "ticker": "ARE",
-      "price": 38.27,
+      "price": 39.17,
       "gamma_flip": null,
-      "net_gamma": 2262.0,
+      "net_gamma": 2315.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Real Estate",
-      "market_cap": 6665127936,
+      "market_cap": 6821872128,
       "gamma_profile": []
     },
     {
       "ticker": "ALLE",
-      "price": 190.48,
+      "price": 188.11,
       "gamma_flip": null,
-      "net_gamma": -34253.0,
+      "net_gamma": -37520.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Industrials",
-      "market_cap": 16061546496,
+      "market_cap": 15861704704,
       "gamma_profile": [
         {
           "strike": 180.0,
-          "net_gamma_exp": -31862.89
-        }
-      ]
-    },
-    {
-      "ticker": "LNT",
-      "price": 73.27,
-      "gamma_flip": null,
-      "net_gamma": 4906.0,
-      "distance_pct": null,
-      "above_flip": null,
-      "sector": "Utilities",
-      "market_cap": 19003426816,
-      "gamma_profile": [
-        {
-          "strike": 67.5,
-          "net_gamma_exp": 4906.47
+          "net_gamma_exp": -35017.46
         }
       ]
     },
     {
       "ticker": "ABNB",
-      "price": 184.18,
+      "price": 185.76,
       "gamma_flip": null,
-      "net_gamma": 744.0,
+      "net_gamma": 771.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Consumer Cyclical",
-      "market_cap": 109907976192,
+      "market_cap": 110850826240,
       "gamma_profile": []
     },
     {
-      "ticker": "ALB",
-      "price": 84.42,
+      "ticker": "LNT",
+      "price": 72.47,
       "gamma_flip": null,
-      "net_gamma": 12147.0,
+      "net_gamma": -7859.0,
       "distance_pct": null,
       "above_flip": null,
-      "sector": "Basic Materials",
-      "market_cap": 9962391552,
-      "gamma_profile": []
-    },
-    {
-      "ticker": "ALGN",
-      "price": 156.18,
-      "gamma_flip": null,
-      "net_gamma": 50204.0,
-      "distance_pct": null,
-      "above_flip": null,
-      "sector": "Healthcare",
-      "market_cap": 11008667648,
+      "sector": "Utilities",
+      "market_cap": 18795939840,
       "gamma_profile": [
         {
-          "strike": 135.0,
-          "net_gamma_exp": 4154.82
+          "strike": 67.5,
+          "net_gamma_exp": 4646.97
+        },
+        {
+          "strike": 75.0,
+          "net_gamma_exp": -12505.51
         }
       ]
     },
     {
-      "ticker": "AKAM",
-      "price": 107.22,
+      "ticker": "ALGN",
+      "price": 155.02,
       "gamma_flip": null,
-      "net_gamma": 39328.0,
+      "net_gamma": 48824.0,
       "distance_pct": null,
       "above_flip": null,
-      "sector": "Technology",
-      "market_cap": 15464251392,
+      "sector": "Healthcare",
+      "market_cap": 10926903296,
+      "gamma_profile": [
+        {
+          "strike": 135.0,
+          "net_gamma_exp": 4054.95
+        }
+      ]
+    },
+    {
+      "ticker": "ALB",
+      "price": 79.71,
+      "gamma_flip": null,
+      "net_gamma": 11737.0,
+      "distance_pct": null,
+      "above_flip": null,
+      "sector": "Basic Materials",
+      "market_cap": 9406565376,
       "gamma_profile": []
     },
     {
       "ticker": "AMCR",
-      "price": 44.72,
+      "price": 43.95,
       "gamma_flip": null,
-      "net_gamma": -2809.0,
+      "net_gamma": -2911.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Consumer Cyclical",
-      "market_cap": 20653740032,
-      "gamma_profile": []
-    },
-    {
-      "ticker": "AEE",
-      "price": 113.31,
-      "gamma_flip": null,
-      "net_gamma": -35245.0,
-      "distance_pct": null,
-      "above_flip": null,
-      "sector": "Utilities",
-      "market_cap": 31379787776,
-      "gamma_profile": []
-    },
-    {
-      "ticker": "GOOG",
-      "price": 283.98,
-      "gamma_flip": null,
-      "net_gamma": -4304.0,
-      "distance_pct": null,
-      "above_flip": null,
-      "sector": "Communication Services",
-      "market_cap": 3491250044928,
+      "market_cap": 20298119168,
       "gamma_profile": []
     },
     {
       "ticker": "AEP",
-      "price": 128.36,
+      "price": 126.19,
       "gamma_flip": null,
-      "net_gamma": 2585.0,
+      "net_gamma": 1812.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Utilities",
-      "market_cap": 69895397376,
+      "market_cap": 68713779200,
+      "gamma_profile": []
+    },
+    {
+      "ticker": "AEE",
+      "price": 111.82,
+      "gamma_flip": null,
+      "net_gamma": -38564.0,
+      "distance_pct": null,
+      "above_flip": null,
+      "sector": "Utilities",
+      "market_cap": 30967150592,
       "gamma_profile": []
     },
     {
       "ticker": "MO",
-      "price": 79.22,
+      "price": 78.95,
       "gamma_flip": null,
-      "net_gamma": -5746.0,
+      "net_gamma": -5813.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Consumer Defensive",
-      "market_cap": 131777478656,
+      "market_cap": 131328344064,
       "gamma_profile": [
         {
           "strike": 90.0,
-          "net_gamma_exp": -1807.51
+          "net_gamma_exp": -1830.91
         }
       ]
     },
     {
-      "ticker": "AAL",
-      "price": 11.72,
+      "ticker": "GOOG",
+      "price": 280.06,
       "gamma_flip": null,
-      "net_gamma": 12050.0,
+      "net_gamma": -4367.0,
       "distance_pct": null,
       "above_flip": null,
-      "sector": "Industrials",
-      "market_cap": 7765888000,
-      "gamma_profile": []
-    },
-    {
-      "ticker": "AWK",
-      "price": 159.0,
-      "gamma_flip": null,
-      "net_gamma": -302.0,
-      "distance_pct": null,
-      "above_flip": null,
-      "sector": "Utilities",
-      "market_cap": 31657639936,
+      "sector": "Communication Services",
+      "market_cap": 3443057491968,
       "gamma_profile": []
     },
     {
       "ticker": "AMT",
-      "price": 188.84,
+      "price": 186.76,
       "gamma_flip": null,
-      "net_gamma": 3248.0,
+      "net_gamma": 6176.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Real Estate",
-      "market_cap": 87577108480,
+      "market_cap": 86612475904,
+      "gamma_profile": []
+    },
+    {
+      "ticker": "AWK",
+      "price": 157.53,
+      "gamma_flip": null,
+      "net_gamma": -306.0,
+      "distance_pct": null,
+      "above_flip": null,
+      "sector": "Utilities",
+      "market_cap": 31364956160,
       "gamma_profile": []
     },
     {
       "ticker": "AMP",
-      "price": 492.94,
+      "price": 494.81,
       "gamma_flip": null,
-      "net_gamma": -1828.0,
+      "net_gamma": -1785.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Financial Services",
-      "market_cap": 42793340928,
+      "market_cap": 42955677696,
       "gamma_profile": []
     },
     {
       "ticker": "AME",
-      "price": 235.81,
+      "price": 235.65,
       "gamma_flip": null,
-      "net_gamma": 4147.0,
+      "net_gamma": 2326.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Industrials",
-      "market_cap": 54075478016,
+      "market_cap": 54038786048,
       "gamma_profile": []
     },
     {
       "ticker": "AIG",
-      "price": 79.05,
+      "price": 79.28,
       "gamma_flip": null,
-      "net_gamma": 26825.0,
+      "net_gamma": 58206.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Financial Services",
-      "market_cap": 40982593536,
-      "gamma_profile": []
+      "market_cap": 41101832192,
+      "gamma_profile": [
+        {
+          "strike": 67.5,
+          "net_gamma_exp": 42912.85
+        }
+      ]
     },
     {
       "ticker": "AON",
-      "price": 337.24,
+      "price": 336.02,
       "gamma_flip": null,
-      "net_gamma": -22857.0,
+      "net_gamma": -23178.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Financial Services",
-      "market_cap": 71547887616,
+      "market_cap": 71289053184,
       "gamma_profile": [
         {
           "strike": 370.0,
-          "net_gamma_exp": -3274.43
+          "net_gamma_exp": -3333.38
         },
         {
           "strike": 380.0,
-          "net_gamma_exp": -2880.5
+          "net_gamma_exp": -2924.06
         }
       ]
     },
     {
       "ticker": "AMGN",
-      "price": 481.26,
+      "price": 481.12,
       "gamma_flip": null,
-      "net_gamma": -21524.0,
+      "net_gamma": -21491.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Healthcare",
-      "market_cap": 260319068160,
-      "gamma_profile": []
-    },
-    {
-      "ticker": "APA",
-      "price": 44.37,
-      "gamma_flip": null,
-      "net_gamma": 3229.0,
-      "distance_pct": null,
-      "above_flip": null,
-      "sector": "Energy",
-      "market_cap": 14897492992,
+      "market_cap": 260243324928,
       "gamma_profile": []
     },
     {
       "ticker": "AIZ",
-      "price": 314.34,
+      "price": 314.42,
       "gamma_flip": null,
       "net_gamma": 0.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Financial Services",
-      "market_cap": 15423674368,
+      "market_cap": 15427600384,
       "gamma_profile": []
     },
     {
-      "ticker": "AAPL",
-      "price": 349.46,
+      "ticker": "APA",
+      "price": 44.69,
       "gamma_flip": null,
-      "net_gamma": 688.0,
+      "net_gamma": 3197.0,
       "distance_pct": null,
       "above_flip": null,
-      "sector": "Technology",
-      "market_cap": 5078416097280,
+      "sector": "Energy",
+      "market_cap": 15004935168,
       "gamma_profile": []
     },
     {
-      "ticker": "AVY",
-      "price": 184.93,
+      "ticker": "ATO",
+      "price": 170.59,
       "gamma_flip": null,
-      "net_gamma": 175.0,
+      "net_gamma": 1650.0,
       "distance_pct": null,
       "above_flip": null,
-      "sector": "Consumer Cyclical",
-      "market_cap": 13964329984,
+      "sector": "Utilities",
+      "market_cap": 29036240896,
       "gamma_profile": [
         {
-          "strike": 165.0,
-          "net_gamma_exp": 2187.79
+          "strike": 150.0,
+          "net_gamma_exp": 4082.07
+        },
+        {
+          "strike": 180.0,
+          "net_gamma_exp": -4440.28
+        },
+        {
+          "strike": 190.0,
+          "net_gamma_exp": 5950.58
+        },
+        {
+          "strike": 195.0,
+          "net_gamma_exp": -2156.81
         }
       ]
     },
     {
-      "ticker": "T",
-      "price": 22.98,
+      "ticker": "AZO",
+      "price": 3018.95,
       "gamma_flip": null,
-      "net_gamma": 8968.0,
+      "net_gamma": 435.0,
       "distance_pct": null,
       "above_flip": null,
-      "sector": "Communication Services",
-      "market_cap": 154804158464,
+      "sector": "Consumer Cyclical",
+      "market_cap": 48588009472,
+      "gamma_profile": []
+    },
+    {
+      "ticker": "AVY",
+      "price": 184.31,
+      "gamma_flip": null,
+      "net_gamma": 108.0,
+      "distance_pct": null,
+      "above_flip": null,
+      "sector": "Consumer Cyclical",
+      "market_cap": 13917513728,
+      "gamma_profile": [
+        {
+          "strike": 165.0,
+          "net_gamma_exp": 2158.04
+        }
+      ]
+    },
+    {
+      "ticker": "BKR",
+      "price": 48.16,
+      "gamma_flip": null,
+      "net_gamma": 14458.0,
+      "distance_pct": null,
+      "above_flip": null,
+      "sector": "Energy",
+      "market_cap": 47826657280,
       "gamma_profile": []
     },
     {
       "ticker": "ADSK",
-      "price": 237.82,
+      "price": 240.1,
       "gamma_flip": null,
-      "net_gamma": 21166.0,
+      "net_gamma": 27231.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Technology",
-      "market_cap": 49466560512,
+      "market_cap": 49940799488,
       "gamma_profile": []
     },
     {
-      "ticker": "BKR",
-      "price": 47.68,
+      "ticker": "T",
+      "price": 22.89,
       "gamma_flip": null,
-      "net_gamma": 13739.0,
+      "net_gamma": 2597.0,
       "distance_pct": null,
       "above_flip": null,
-      "sector": "Energy",
-      "market_cap": 47349981184,
+      "sector": "Communication Services",
+      "market_cap": 154197868544,
       "gamma_profile": []
     },
     {
-      "ticker": "AXON",
-      "price": 380.47,
+      "ticker": "BALL",
+      "price": 66.02,
       "gamma_flip": null,
-      "net_gamma": 16191.0,
+      "net_gamma": 2738.0,
       "distance_pct": null,
       "above_flip": null,
-      "sector": "Industrials",
-      "market_cap": 30982703104,
+      "sector": "Consumer Cyclical",
+      "market_cap": 17184446464,
       "gamma_profile": []
     },
     {
       "ticker": "BIO",
-      "price": 368.63,
+      "price": 366.43,
       "gamma_flip": null,
-      "net_gamma": -191.0,
+      "net_gamma": -193.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Healthcare",
-      "market_cap": 9913545728,
+      "market_cap": 9854381056,
+      "gamma_profile": []
+    },
+    {
+      "ticker": "AXON",
+      "price": 397.42,
+      "gamma_flip": null,
+      "net_gamma": 21430.0,
+      "distance_pct": null,
+      "above_flip": null,
+      "sector": "Industrials",
+      "market_cap": 32362989568,
       "gamma_profile": []
     },
     {
       "ticker": "BBWI",
-      "price": 17.03,
+      "price": 17.0,
       "gamma_flip": null,
-      "net_gamma": 21013.0,
+      "net_gamma": 20973.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Consumer Cyclical",
-      "market_cap": 3368955648,
+      "market_cap": 3363020800,
       "gamma_profile": []
     },
     {
       "ticker": "BRK-B",
-      "price": 576.28,
+      "price": 577.37,
       "gamma_flip": null,
-      "net_gamma": -19067.0,
+      "net_gamma": -15121.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Financial Services",
-      "market_cap": 1224317992960,
+      "market_cap": 1226633641984,
+      "gamma_profile": []
+    },
+    {
+      "ticker": "BLDR",
+      "price": 55.58,
+      "gamma_flip": null,
+      "net_gamma": 21455.0,
+      "distance_pct": null,
+      "above_flip": null,
+      "sector": "Industrials",
+      "market_cap": 5980759552,
+      "gamma_profile": []
+    },
+    {
+      "ticker": "BR",
+      "price": 196.54,
+      "gamma_flip": null,
+      "net_gamma": -1525.0,
+      "distance_pct": null,
+      "above_flip": null,
+      "sector": "Technology",
+      "market_cap": 22229899264,
+      "gamma_profile": []
+    },
+    {
+      "ticker": "BX",
+      "price": 120.23,
+      "gamma_flip": null,
+      "net_gamma": 27029.0,
+      "distance_pct": null,
+      "above_flip": null,
+      "sector": "Financial Services",
+      "market_cap": 148408729600,
       "gamma_profile": []
     },
     {
       "ticker": "BRO",
-      "price": 75.65,
+      "price": 76.0,
       "gamma_flip": null,
       "net_gamma": 0.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Financial Services",
-      "market_cap": 25092489216,
-      "gamma_profile": []
-    },
-    {
-      "ticker": "BR",
-      "price": 186.75,
-      "gamma_flip": null,
-      "net_gamma": -2024.0,
-      "distance_pct": null,
-      "above_flip": null,
-      "sector": "Technology",
-      "market_cap": 21122590720,
-      "gamma_profile": []
-    },
-    {
-      "ticker": "BX",
-      "price": 119.55,
-      "gamma_flip": null,
-      "net_gamma": 27009.0,
-      "distance_pct": null,
-      "above_flip": null,
-      "sector": "Financial Services",
-      "market_cap": 147569360896,
-      "gamma_profile": []
-    },
-    {
-      "ticker": "BLDR",
-      "price": 56.88,
-      "gamma_flip": null,
-      "net_gamma": 21185.0,
-      "distance_pct": null,
-      "above_flip": null,
-      "sector": "Industrials",
-      "market_cap": 6120647680,
+      "market_cap": 25208580096,
       "gamma_profile": []
     },
     {
       "ticker": "CHRW",
-      "price": 146.99,
+      "price": 145.0,
       "gamma_flip": null,
-      "net_gamma": 61886.0,
+      "net_gamma": 63865.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Industrials",
-      "market_cap": 17041680384,
+      "market_cap": 16811536384,
       "gamma_profile": []
     },
     {
       "ticker": "AVGO",
-      "price": 310.22,
+      "price": 312.04,
       "gamma_flip": null,
-      "net_gamma": 11186.0,
+      "net_gamma": 8055.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Technology",
-      "market_cap": 1480875442176,
+      "market_cap": 1489563549696,
+      "gamma_profile": []
+    },
+    {
+      "ticker": "KMX",
+      "price": 50.86,
+      "gamma_flip": null,
+      "net_gamma": 10989.0,
+      "distance_pct": null,
+      "above_flip": null,
+      "sector": "Consumer Cyclical",
+      "market_cap": 7219210752,
+      "gamma_profile": []
+    },
+    {
+      "ticker": "BSX",
+      "price": 44.07,
+      "gamma_flip": null,
+      "net_gamma": 24046.0,
+      "distance_pct": null,
+      "above_flip": null,
+      "sector": "Healthcare",
+      "market_cap": 63878287360,
       "gamma_profile": []
     },
     {
       "ticker": "CZR",
-      "price": 29.45,
+      "price": 29.55,
       "gamma_flip": null,
-      "net_gamma": 423958.0,
+      "net_gamma": 515567.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Consumer Cyclical",
-      "market_cap": 6002119168,
+      "market_cap": 6022499840,
       "gamma_profile": [
         {
           "strike": 27.0,
-          "net_gamma_exp": -4517.68
+          "net_gamma_exp": -4434.75
         },
         {
           "strike": 32.0,
-          "net_gamma_exp": 21671.5
+          "net_gamma_exp": 22159.12
         },
         {
           "strike": 33.0,
-          "net_gamma_exp": -1429.56
+          "net_gamma_exp": -1410.7
         }
       ]
     },
     {
       "ticker": "CDNS",
-      "price": 290.14,
+      "price": 307.0,
       "gamma_flip": null,
-      "net_gamma": 9542.0,
+      "net_gamma": 11196.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Technology",
-      "market_cap": 79608332288,
-      "gamma_profile": []
-    },
-    {
-      "ticker": "BSX",
-      "price": 44.2,
-      "gamma_flip": null,
-      "net_gamma": 22055.0,
-      "distance_pct": null,
-      "above_flip": null,
-      "sector": "Healthcare",
-      "market_cap": 64066719744,
-      "gamma_profile": []
-    },
-    {
-      "ticker": "KMX",
-      "price": 49.77,
-      "gamma_flip": null,
-      "net_gamma": 14802.0,
-      "distance_pct": null,
-      "above_flip": null,
-      "sector": "Consumer Cyclical",
-      "market_cap": 7064493056,
+      "market_cap": 84234354688,
       "gamma_profile": []
     },
     {
       "ticker": "COF",
-      "price": 177.74,
+      "price": 176.17,
       "gamma_flip": null,
-      "net_gamma": 14449.0,
+      "net_gamma": 14722.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Financial Services",
-      "market_cap": 106916511744,
+      "market_cap": 105972097024,
+      "gamma_profile": []
+    },
+    {
+      "ticker": "CPB",
+      "price": 22.81,
+      "gamma_flip": null,
+      "net_gamma": 314.0,
+      "distance_pct": null,
+      "above_flip": null,
+      "sector": "Consumer Defensive",
+      "market_cap": 6819196416,
       "gamma_profile": []
     },
     {
       "ticker": "CAH",
-      "price": 268.01,
+      "price": 269.39,
       "gamma_flip": null,
-      "net_gamma": -38853.0,
+      "net_gamma": -39990.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Healthcare",
-      "market_cap": 61946937344,
+      "market_cap": 62265905152,
       "gamma_profile": []
     },
     {
       "ticker": "CBRE",
-      "price": 136.76,
+      "price": 138.83,
       "gamma_flip": null,
-      "net_gamma": 9818.0,
+      "net_gamma": 5511.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Real Estate",
-      "market_cap": 39413719040,
+      "market_cap": 40010285056,
       "gamma_profile": [
         {
           "strike": 150.0,
-          "net_gamma_exp": 0.0
+          "net_gamma_exp": -5137.01
         }
       ]
     },
     {
       "ticker": "CCL",
-      "price": 28.42,
+      "price": 29.01,
       "gamma_flip": null,
-      "net_gamma": 30731.0,
+      "net_gamma": 8887.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Consumer Cyclical",
-      "market_cap": 38213820416,
-      "gamma_profile": []
-    },
-    {
-      "ticker": "CDW",
-      "price": 184.04,
-      "gamma_flip": null,
-      "net_gamma": -142.0,
-      "distance_pct": null,
-      "above_flip": null,
-      "sector": "Technology",
-      "market_cap": 22969907200,
+      "market_cap": 39007141888,
       "gamma_profile": []
     },
     {
       "ticker": "CARR",
-      "price": 53.84,
+      "price": 53.56,
       "gamma_flip": null,
-      "net_gamma": 114356.0,
+      "net_gamma": 113883.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Industrials",
-      "market_cap": 44049743872,
+      "market_cap": 43820662784,
       "gamma_profile": []
     },
     {
-      "ticker": "CBOE",
-      "price": 383.52,
+      "ticker": "CDW",
+      "price": 184.17,
       "gamma_flip": null,
-      "net_gamma": -6560.0,
+      "net_gamma": -141.0,
       "distance_pct": null,
       "above_flip": null,
-      "sector": "Financial Services",
-      "market_cap": 40012730368,
-      "gamma_profile": []
-    },
-    {
-      "ticker": "COR",
-      "price": 357.88,
-      "gamma_flip": null,
-      "net_gamma": 19715.0,
-      "distance_pct": null,
-      "above_flip": null,
-      "sector": "Healthcare",
-      "market_cap": 68133113856,
+      "sector": "Technology",
+      "market_cap": 22986131456,
       "gamma_profile": []
     },
     {
       "ticker": "CAT",
-      "price": 563.69,
+      "price": 563.4,
       "gamma_flip": null,
-      "net_gamma": 16074.0,
+      "net_gamma": 4355.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Industrials",
-      "market_cap": 257941258240,
+      "market_cap": 257808564224,
+      "gamma_profile": []
+    },
+    {
+      "ticker": "COR",
+      "price": 363.36,
+      "gamma_flip": null,
+      "net_gamma": 21105.0,
+      "distance_pct": null,
+      "above_flip": null,
+      "sector": "Healthcare",
+      "market_cap": 69176393728,
+      "gamma_profile": []
+    },
+    {
+      "ticker": "CBOE",
+      "price": 388.74,
+      "gamma_flip": null,
+      "net_gamma": -5750.0,
+      "distance_pct": null,
+      "above_flip": null,
+      "sector": "Financial Services",
+      "market_cap": 40557334528,
       "gamma_profile": []
     },
     {
       "ticker": "CRL",
-      "price": 344.0,
+      "price": 341.69,
       "gamma_flip": null,
-      "net_gamma": -304.0,
+      "net_gamma": -381.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Healthcare",
-      "market_cap": 16483608576,
+      "market_cap": 16372919296,
       "gamma_profile": []
     },
     {
       "ticker": "CNC",
-      "price": 62.65,
+      "price": 61.53,
       "gamma_flip": null,
-      "net_gamma": -7743.0,
+      "net_gamma": -8328.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Healthcare",
-      "market_cap": 31016011776,
+      "market_cap": 30461534208,
       "gamma_profile": []
     },
     {
       "ticker": "CB",
-      "price": 378.46,
+      "price": 378.93,
       "gamma_flip": null,
-      "net_gamma": 4485.0,
+      "net_gamma": 4284.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Financial Services",
-      "market_cap": 144601710592,
+      "market_cap": 144781279232,
       "gamma_profile": [
         {
           "strike": 420.0,
-          "net_gamma_exp": 2662.32
+          "net_gamma_exp": 2686.98
         },
         {
           "strike": 430.0,
-          "net_gamma_exp": 10322.85
+          "net_gamma_exp": 10425.81
         }
       ]
     },
     {
       "ticker": "CHD",
-      "price": 113.58,
+      "price": 112.83,
       "gamma_flip": null,
-      "net_gamma": -883.0,
+      "net_gamma": -907.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Consumer Defensive",
-      "market_cap": 26808520704,
-      "gamma_profile": []
-    },
-    {
-      "ticker": "SCHW",
-      "price": 91.2,
-      "gamma_flip": null,
-      "net_gamma": 33380.0,
-      "distance_pct": null,
-      "above_flip": null,
-      "sector": "Financial Services",
-      "market_cap": 157411901440,
+      "market_cap": 26631495680,
       "gamma_profile": []
     },
     {
       "ticker": "CHTR",
-      "price": 160.02,
+      "price": 178.39,
       "gamma_flip": null,
-      "net_gamma": 24629.0,
+      "net_gamma": 61807.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Communication Services",
-      "market_cap": 28651829248,
-      "gamma_profile": []
-    },
-    {
-      "ticker": "CVX",
-      "price": 212.02,
-      "gamma_flip": null,
-      "net_gamma": -6134.0,
-      "distance_pct": null,
-      "above_flip": null,
-      "sector": "Energy",
-      "market_cap": 413704814592,
-      "gamma_profile": []
-    },
-    {
-      "ticker": "CINF",
-      "price": 187.03,
-      "gamma_flip": null,
-      "net_gamma": 41919.0,
-      "distance_pct": null,
-      "above_flip": null,
-      "sector": "Financial Services",
-      "market_cap": 28711034880,
+      "market_cap": 31941005312,
       "gamma_profile": [
         {
           "strike": 190.0,
-          "net_gamma_exp": 41919.03
+          "net_gamma_exp": -3027.6
+        },
+        {
+          "strike": 195.0,
+          "net_gamma_exp": -78461.75
         }
       ]
     },
     {
-      "ticker": "CI",
-      "price": 269.63,
+      "ticker": "CVX",
+      "price": 212.45,
       "gamma_flip": null,
-      "net_gamma": 10224.0,
+      "net_gamma": -5937.0,
       "distance_pct": null,
       "above_flip": null,
-      "sector": "Healthcare",
-      "market_cap": 71048200192,
+      "sector": "Energy",
+      "market_cap": 414543839232,
       "gamma_profile": []
     },
     {
-      "ticker": "CLX",
-      "price": 113.67,
+      "ticker": "SCHW",
+      "price": 94.17,
       "gamma_flip": null,
-      "net_gamma": 4732.0,
+      "net_gamma": 46211.0,
+      "distance_pct": null,
+      "above_flip": null,
+      "sector": "Financial Services",
+      "market_cap": 162538143744,
+      "gamma_profile": []
+    },
+    {
+      "ticker": "CINF",
+      "price": 187.26,
+      "gamma_flip": null,
+      "net_gamma": 47833.0,
+      "distance_pct": null,
+      "above_flip": null,
+      "sector": "Financial Services",
+      "market_cap": 28746342400,
+      "gamma_profile": [
+        {
+          "strike": 190.0,
+          "net_gamma_exp": 47832.92
+        }
+      ]
+    },
+    {
+      "ticker": "CLX",
+      "price": 113.39,
+      "gamma_flip": null,
+      "net_gamma": 6121.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Consumer Defensive",
-      "market_cap": 13770823680,
+      "market_cap": 13736902656,
+      "gamma_profile": []
+    },
+    {
+      "ticker": "CI",
+      "price": 267.6,
+      "gamma_flip": null,
+      "net_gamma": 11032.0,
+      "distance_pct": null,
+      "above_flip": null,
+      "sector": "Healthcare",
+      "market_cap": 70513287168,
       "gamma_profile": []
     },
     {
       "ticker": "CTAS",
-      "price": 220.14,
+      "price": 221.75,
       "gamma_flip": null,
-      "net_gamma": 173259.0,
+      "net_gamma": 180267.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Industrials",
-      "market_cap": 87412113408,
+      "market_cap": 88051400704,
       "gamma_profile": []
     },
     {
       "ticker": "CTSH",
-      "price": 63.88,
+      "price": 64.3,
       "gamma_flip": null,
-      "net_gamma": 4381.0,
+      "net_gamma": 4371.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Technology",
-      "market_cap": 28556304384,
+      "market_cap": 28744058880,
       "gamma_profile": [
         {
           "strike": 70.0,
-          "net_gamma_exp": -24960.24
+          "net_gamma_exp": -24589.59
         },
         {
           "strike": 72.5,
-          "net_gamma_exp": -3279.34
+          "net_gamma_exp": -4088.53
         }
       ]
     },
     {
       "ticker": "KO",
-      "price": 96.34,
+      "price": 97.05,
       "gamma_flip": null,
-      "net_gamma": -37496.0,
+      "net_gamma": -27952.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Consumer Defensive",
-      "market_cap": 414445240320,
-      "gamma_profile": []
-    },
-    {
-      "ticker": "CMCSA",
-      "price": 25.16,
-      "gamma_flip": null,
-      "net_gamma": 3081776.0,
-      "distance_pct": null,
-      "above_flip": null,
-      "sector": "Communication Services",
-      "market_cap": 89343311872,
+      "market_cap": 417499643904,
       "gamma_profile": []
     },
     {
       "ticker": "CAG",
-      "price": 14.51,
+      "price": 14.23,
       "gamma_flip": null,
-      "net_gamma": 4540.0,
+      "net_gamma": 3966.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Consumer Defensive",
-      "market_cap": 6927241216,
+      "market_cap": 6793565696,
       "gamma_profile": []
+    },
+    {
+      "ticker": "CMCSA",
+      "price": 27.31,
+      "gamma_flip": null,
+      "net_gamma": 3405205.0,
+      "distance_pct": null,
+      "above_flip": null,
+      "sector": "Communication Services",
+      "market_cap": 96977977344,
+      "gamma_profile": [
+        {
+          "strike": 31.0,
+          "net_gamma_exp": -3306.07
+        }
+      ]
     },
     {
       "ticker": "COP",
-      "price": 136.01,
+      "price": 136.75,
       "gamma_flip": null,
-      "net_gamma": -72293.0,
+      "net_gamma": -70714.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Energy",
-      "market_cap": 160809385984,
-      "gamma_profile": []
-    },
-    {
-      "ticker": "COO",
-      "price": 61.77,
-      "gamma_flip": null,
-      "net_gamma": 1492.0,
-      "distance_pct": null,
-      "above_flip": null,
-      "sector": "Healthcare",
-      "market_cap": 11745892352,
+      "market_cap": 161684324352,
       "gamma_profile": []
     },
     {
       "ticker": "CPRT",
-      "price": 28.61,
+      "price": 29.68,
       "gamma_flip": null,
-      "net_gamma": 31255.0,
+      "net_gamma": 35839.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Industrials",
-      "market_cap": 26503673856,
+      "market_cap": 27494899712,
       "gamma_profile": []
     },
     {
-      "ticker": "CEG",
-      "price": 243.23,
+      "ticker": "COO",
+      "price": 59.94,
       "gamma_flip": null,
-      "net_gamma": 5501.0,
+      "net_gamma": 1609.0,
       "distance_pct": null,
       "above_flip": null,
-      "sector": "Utilities",
-      "market_cap": 85521735680,
+      "sector": "Healthcare",
+      "market_cap": 11397908480,
       "gamma_profile": []
     },
     {
       "ticker": "CPAY",
-      "price": 464.62,
+      "price": 462.34,
       "gamma_flip": null,
-      "net_gamma": -1776.0,
+      "net_gamma": -1806.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Technology",
-      "market_cap": 29722591232,
+      "market_cap": 29576734720,
+      "gamma_profile": []
+    },
+    {
+      "ticker": "CEG",
+      "price": 240.12,
+      "gamma_flip": null,
+      "net_gamma": 5462.0,
+      "distance_pct": null,
+      "above_flip": null,
+      "sector": "Utilities",
+      "market_cap": 84428234752,
       "gamma_profile": []
     },
     {
       "ticker": "CSGP",
-      "price": 33.24,
+      "price": 34.59,
       "gamma_flip": null,
-      "net_gamma": 22253.0,
+      "net_gamma": 22110.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Real Estate",
-      "market_cap": 13373693952,
+      "market_cap": 13916849152,
       "gamma_profile": []
     },
     {
       "ticker": "CMI",
-      "price": 431.11,
+      "price": 437.0,
       "gamma_flip": null,
-      "net_gamma": 4928.0,
+      "net_gamma": 4937.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Industrials",
-      "market_cap": 59062067200,
+      "market_cap": 59868999680,
       "gamma_profile": []
     },
     {
       "ticker": "DRI",
-      "price": 238.34,
+      "price": 239.6,
       "gamma_flip": null,
-      "net_gamma": 506.0,
+      "net_gamma": 565.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Consumer Cyclical",
-      "market_cap": 26966554624,
+      "market_cap": 27109117952,
       "gamma_profile": []
     },
     {
       "ticker": "DVA",
-      "price": 159.57,
+      "price": 159.78,
       "gamma_flip": null,
-      "net_gamma": 225479.0,
+      "net_gamma": 225724.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Healthcare",
-      "market_cap": 10036953088,
+      "market_cap": 10050161664,
       "gamma_profile": []
     },
     {
       "ticker": "DHR",
-      "price": 233.3,
+      "price": 235.62,
       "gamma_flip": null,
-      "net_gamma": 5072.0,
+      "net_gamma": 5340.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Healthcare",
-      "market_cap": 164133748736,
+      "market_cap": 165765922816,
       "gamma_profile": []
     },
     {
       "ticker": "DECK",
-      "price": 75.99,
+      "price": 75.75,
       "gamma_flip": null,
-      "net_gamma": 19592.0,
+      "net_gamma": 20973.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Consumer Cyclical",
-      "market_cap": 10143143936,
+      "market_cap": 10111109120,
       "gamma_profile": []
     },
     {
       "ticker": "DELL",
-      "price": 334.14,
+      "price": 341.99,
       "gamma_flip": null,
-      "net_gamma": -549.0,
+      "net_gamma": -693.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Technology",
-      "market_cap": 212450476032,
+      "market_cap": 217441599488,
       "gamma_profile": []
     },
     {
       "ticker": "DLR",
-      "price": 166.4,
+      "price": 166.61,
       "gamma_flip": null,
-      "net_gamma": 9481.0,
+      "net_gamma": 9549.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Real Estate",
-      "market_cap": 64062480384,
+      "market_cap": 64143331328,
       "gamma_profile": [
         {
           "strike": 145.0,
-          "net_gamma_exp": 1021.39
+          "net_gamma_exp": 1030.3
         }
       ]
     },
     {
       "ticker": "DPZ",
-      "price": 363.24,
+      "price": 363.31,
       "gamma_flip": null,
-      "net_gamma": 97813.0,
+      "net_gamma": 97460.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Consumer Cyclical",
-      "market_cap": 11949163520,
+      "market_cap": 11951466496,
       "gamma_profile": [
         {
           "strike": 410.0,
-          "net_gamma_exp": -3785.64
+          "net_gamma_exp": -3784.84
         }
       ]
     },
     {
       "ticker": "DOV",
-      "price": 206.97,
+      "price": 206.36,
       "gamma_flip": null,
-      "net_gamma": 5949.0,
+      "net_gamma": 5745.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Industrials",
-      "market_cap": 27528601600,
+      "market_cap": 27447465984,
       "gamma_profile": [
         {
           "strike": 210.0,
-          "net_gamma_exp": -2959.66
+          "net_gamma_exp": -3025.5
         }
       ]
     },
     {
       "ticker": "DG",
-      "price": 139.56,
+      "price": 136.71,
       "gamma_flip": null,
-      "net_gamma": 485.0,
+      "net_gamma": 805.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Consumer Defensive",
-      "market_cap": 30478340096,
+      "market_cap": 29855934464,
       "gamma_profile": []
     },
     {
       "ticker": "DUK",
-      "price": 132.09,
+      "price": 130.67,
       "gamma_flip": null,
-      "net_gamma": 17290.0,
+      "net_gamma": 27992.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Utilities",
-      "market_cap": 102991667200,
+      "market_cap": 101884477440,
       "gamma_profile": []
     },
     {
-      "ticker": "ELV",
-      "price": 384.33,
+      "ticker": "EBAY",
+      "price": 108.15,
       "gamma_flip": null,
-      "net_gamma": 11801.0,
+      "net_gamma": 12982.0,
+      "distance_pct": null,
+      "above_flip": null,
+      "sector": "Consumer Cyclical",
+      "market_cap": 47477850112,
+      "gamma_profile": [
+        {
+          "strike": 92.5,
+          "net_gamma_exp": 3532.77
+        }
+      ]
+    },
+    {
+      "ticker": "ELV",
+      "price": 383.02,
+      "gamma_flip": null,
+      "net_gamma": 13514.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Healthcare",
-      "market_cap": 83036758016,
+      "market_cap": 82753724416,
       "gamma_profile": []
     },
     {
       "ticker": "EFX",
-      "price": 181.88,
+      "price": 182.81,
       "gamma_flip": null,
-      "net_gamma": 3172.0,
+      "net_gamma": 2818.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Industrials",
-      "market_cap": 21283084288,
+      "market_cap": 21391908864,
       "gamma_profile": []
     },
     {
       "ticker": "EQIX",
-      "price": 1007.85,
+      "price": 993.56,
       "gamma_flip": null,
-      "net_gamma": 1020.0,
+      "net_gamma": 826.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Real Estate",
-      "market_cap": 99765379072,
+      "market_cap": 98350833664,
+      "gamma_profile": []
+    },
+    {
+      "ticker": "LLY",
+      "price": 1424.1,
+      "gamma_flip": null,
+      "net_gamma": 2253.0,
+      "distance_pct": null,
+      "above_flip": null,
+      "sector": "Healthcare",
+      "market_cap": 1268509966336,
       "gamma_profile": []
     },
     {
       "ticker": "ENPH",
-      "price": 21.13,
+      "price": 20.7,
       "gamma_flip": null,
-      "net_gamma": 7616.0,
+      "net_gamma": 7598.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Technology",
-      "market_cap": 2795800576,
+      "market_cap": 2738905600,
       "gamma_profile": []
     },
     {
       "ticker": "EQT",
-      "price": 50.23,
+      "price": 50.46,
       "gamma_flip": null,
-      "net_gamma": 8088.0,
+      "net_gamma": 7243.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Energy",
-      "market_cap": 31421347840,
+      "market_cap": 31565223936,
       "gamma_profile": []
     },
     {
       "ticker": "EG",
-      "price": 415.75,
+      "price": 414.03,
       "gamma_flip": null,
-      "net_gamma": 1690.0,
+      "net_gamma": 1658.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Financial Services",
-      "market_cap": 15400625152,
+      "market_cap": 15336911872,
       "gamma_profile": [
         {
           "strike": 380.0,
-          "net_gamma_exp": 1690.49
+          "net_gamma_exp": 1657.85
         }
       ]
     },
     {
       "ticker": "ES",
-      "price": 72.17,
+      "price": 71.47,
       "gamma_flip": null,
-      "net_gamma": 5101.0,
+      "net_gamma": 4771.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Utilities",
-      "market_cap": 27184615424,
+      "market_cap": 26920945664,
       "gamma_profile": []
     },
     {
       "ticker": "EXC",
-      "price": 45.96,
+      "price": 45.35,
       "gamma_flip": null,
-      "net_gamma": 168168.0,
+      "net_gamma": 132490.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Utilities",
-      "market_cap": 47563849728,
+      "market_cap": 46932561920,
       "gamma_profile": []
     },
     {
       "ticker": "ETSY",
-      "price": 82.45,
+      "price": 80.59,
       "gamma_flip": null,
-      "net_gamma": 6643.0,
+      "net_gamma": 12268.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Consumer Cyclical",
-      "market_cap": 7107675136,
+      "market_cap": 6947332096,
       "gamma_profile": []
     },
     {
       "ticker": "EXR",
-      "price": 161.2,
+      "price": 160.99,
       "gamma_flip": null,
-      "net_gamma": -5066.0,
+      "net_gamma": -5054.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Real Estate",
-      "market_cap": 35166232576,
+      "market_cap": 35120422912,
       "gamma_profile": []
     },
     {
       "ticker": "FFIV",
-      "price": 395.88,
+      "price": 412.53,
       "gamma_flip": null,
-      "net_gamma": 2652.0,
+      "net_gamma": 3271.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Technology",
-      "market_cap": 22539857920,
+      "market_cap": 23487844352,
       "gamma_profile": []
     },
     {
       "ticker": "XOM",
-      "price": 162.15,
+      "price": 162.74,
       "gamma_flip": null,
-      "net_gamma": 46879904.0,
+      "net_gamma": 49923647.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Energy",
-      "market_cap": 661445935104,
+      "market_cap": 663852679168,
       "gamma_profile": [
         {
           "strike": 140.0,
-          "net_gamma_exp": 549878.5099999999
+          "net_gamma_exp": 530943.43
         },
         {
           "strike": 145.0,
-          "net_gamma_exp": 416175.13
+          "net_gamma_exp": 418225.12
         },
         {
           "strike": 149.0,
-          "net_gamma_exp": 2897.55
+          "net_gamma_exp": 2840.39
         },
         {
           "strike": 150.0,
-          "net_gamma_exp": 3290167.59
+          "net_gamma_exp": 3276863.5199999996
         },
         {
           "strike": 152.5,
-          "net_gamma_exp": 4017.05
+          "net_gamma_exp": 4076.37
         },
         {
           "strike": 155.0,
-          "net_gamma_exp": 2480496.84
+          "net_gamma_exp": 2515100.69
         },
         {
           "strike": 157.5,
-          "net_gamma_exp": 81895.87
+          "net_gamma_exp": 84076.01
         },
         {
           "strike": 160.0,
-          "net_gamma_exp": 1785420.0499999998
+          "net_gamma_exp": 2440677.97
         },
         {
           "strike": 162.5,
-          "net_gamma_exp": -699583.6399999999
+          "net_gamma_exp": -495548.9600000001
         },
         {
           "strike": 165.0,
-          "net_gamma_exp": 7491250.23
+          "net_gamma_exp": 8484714.15
         },
         {
           "strike": 167.5,
-          "net_gamma_exp": 1349413.94
+          "net_gamma_exp": 1482988.81
         },
         {
           "strike": 170.0,
-          "net_gamma_exp": 8223103.770000001
+          "net_gamma_exp": 8810303.23
         },
         {
           "strike": 172.5,
-          "net_gamma_exp": 303612.3
+          "net_gamma_exp": 315690.16000000003
         },
         {
           "strike": 175.0,
-          "net_gamma_exp": 3233490.1399999997
+          "net_gamma_exp": 3368418.07
         },
         {
           "strike": 177.5,
-          "net_gamma_exp": 101229.29
+          "net_gamma_exp": 105027.69
         },
         {
           "strike": 180.0,
-          "net_gamma_exp": 9344512.33
+          "net_gamma_exp": 9667396.23
         },
         {
           "strike": 182.5,
-          "net_gamma_exp": 8836.17
+          "net_gamma_exp": 8958.7
         },
         {
           "strike": 185.0,
-          "net_gamma_exp": 3660243.26
+          "net_gamma_exp": 3750803.95
         }
       ]
     },
     {
       "ticker": "FICO",
-      "price": 653.25,
+      "price": 644.11,
       "gamma_flip": null,
-      "net_gamma": 7754.0,
+      "net_gamma": 7524.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Technology",
-      "market_cap": 13967091712,
+      "market_cap": 13771669504,
       "gamma_profile": [
         {
           "strike": 600.0,
-          "net_gamma_exp": 2897.0
+          "net_gamma_exp": 2768.92
         }
       ]
     },
     {
       "ticker": "FMC",
-      "price": 3.75,
+      "price": 3.67,
       "gamma_flip": null,
-      "net_gamma": 14877.0,
+      "net_gamma": 16202.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Basic Materials",
-      "market_cap": 583344000,
+      "market_cap": 570899328,
       "gamma_profile": []
     },
     {
       "ticker": "FIS",
-      "price": 25.78,
+      "price": 25.19,
       "gamma_flip": null,
-      "net_gamma": 43138.0,
+      "net_gamma": 43181.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Technology",
-      "market_cap": 13288822784,
-      "gamma_profile": []
-    },
-    {
-      "ticker": "FTV",
-      "price": 67.41,
-      "gamma_flip": null,
-      "net_gamma": -3781.0,
-      "distance_pct": null,
-      "above_flip": null,
-      "sector": "Technology",
-      "market_cap": 20064212992,
+      "market_cap": 12984695808,
       "gamma_profile": []
     },
     {
       "ticker": "FSLR",
-      "price": 147.14,
+      "price": 145.04,
       "gamma_flip": null,
-      "net_gamma": 20944.0,
+      "net_gamma": 20670.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Technology",
-      "market_cap": 15814776832,
+      "market_cap": 15589065728,
       "gamma_profile": []
     },
     {
-      "ticker": "BEN",
-      "price": 33.6,
+      "ticker": "FTV",
+      "price": 66.23,
       "gamma_flip": null,
-      "net_gamma": 4875.0,
+      "net_gamma": -3022.0,
       "distance_pct": null,
       "above_flip": null,
-      "sector": "Financial Services",
-      "market_cap": 17219999744,
+      "sector": "Technology",
+      "market_cap": 19712993280,
       "gamma_profile": []
     },
     {
       "ticker": "FOXA",
-      "price": 69.8,
+      "price": 71.03,
       "gamma_flip": null,
-      "net_gamma": -3279.0,
+      "net_gamma": -3207.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Communication Services",
-      "market_cap": 39639826432,
+      "market_cap": 40338345984,
       "gamma_profile": [
         {
           "strike": 80.0,
-          "net_gamma_exp": -1520.5
+          "net_gamma_exp": -1463.51
         }
       ]
     },
     {
-      "ticker": "F",
-      "price": 12.11,
+      "ticker": "BEN",
+      "price": 33.54,
       "gamma_flip": null,
-      "net_gamma": 600782.0,
+      "net_gamma": 4829.0,
       "distance_pct": null,
       "above_flip": null,
-      "sector": "Consumer Cyclical",
-      "market_cap": 48357863424,
-      "gamma_profile": [
-        {
-          "strike": 11.82,
-          "net_gamma_exp": 1215941.08
-        }
-      ]
+      "sector": "Financial Services",
+      "market_cap": 17189251072,
+      "gamma_profile": []
     },
     {
       "ticker": "IT",
-      "price": 187.01,
+      "price": 191.17,
       "gamma_flip": null,
-      "net_gamma": 1968.0,
+      "net_gamma": 1635.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Technology",
-      "market_cap": 11796843520,
+      "market_cap": 12059261952,
       "gamma_profile": []
     },
     {
       "ticker": "GIS",
-      "price": 33.2,
+      "price": 32.72,
       "gamma_flip": null,
-      "net_gamma": 5070.0,
+      "net_gamma": 4825.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Consumer Defensive",
-      "market_cap": 17751613440,
-      "gamma_profile": []
-    },
-    {
-      "ticker": "GE",
-      "price": 332.61,
-      "gamma_flip": null,
-      "net_gamma": -4100.0,
-      "distance_pct": null,
-      "above_flip": null,
-      "sector": "Industrials",
-      "market_cap": 343703158784,
-      "gamma_profile": []
-    },
-    {
-      "ticker": "GEHC",
-      "price": 84.25,
-      "gamma_flip": null,
-      "net_gamma": 4351.0,
-      "distance_pct": null,
-      "above_flip": null,
-      "sector": "Healthcare",
-      "market_cap": 38092611584,
+      "market_cap": 17494964224,
       "gamma_profile": []
     },
     {
       "ticker": "GPC",
-      "price": 124.66,
+      "price": 124.22,
       "gamma_flip": null,
-      "net_gamma": -971.0,
+      "net_gamma": -1147.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Consumer Cyclical",
-      "market_cap": 17186211840,
+      "market_cap": 17125552128,
+      "gamma_profile": []
+    },
+    {
+      "ticker": "GEHC",
+      "price": 82.74,
+      "gamma_flip": null,
+      "net_gamma": 15574.0,
+      "distance_pct": null,
+      "above_flip": null,
+      "sector": "Healthcare",
+      "market_cap": 37409882112,
+      "gamma_profile": []
+    },
+    {
+      "ticker": "GE",
+      "price": 334.71,
+      "gamma_flip": null,
+      "net_gamma": -4075.0,
+      "distance_pct": null,
+      "above_flip": null,
+      "sector": "Industrials",
+      "market_cap": 345873219584,
       "gamma_profile": []
     },
     {
       "ticker": "GNRC",
-      "price": 214.94,
+      "price": 212.68,
       "gamma_flip": null,
-      "net_gamma": 2859.0,
+      "net_gamma": 2692.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Industrials",
-      "market_cap": 12679092224,
+      "market_cap": 12545776640,
       "gamma_profile": []
     },
     {
       "ticker": "GD",
-      "price": 372.52,
+      "price": 376.93,
       "gamma_flip": null,
-      "net_gamma": 35643.0,
+      "net_gamma": 42864.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Industrials",
-      "market_cap": 100663730176,
+      "market_cap": 101855420416,
       "gamma_profile": [
         {
           "strike": 410.0,
-          "net_gamma_exp": -40581.23
+          "net_gamma_exp": -38517.18
         }
       ]
     },
     {
       "ticker": "GM",
-      "price": 84.35,
+      "price": 83.71,
       "gamma_flip": null,
-      "net_gamma": -50904.0,
+      "net_gamma": -51203.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Consumer Cyclical",
-      "market_cap": 71153393664,
+      "market_cap": 70613524480,
       "gamma_profile": []
     },
     {
       "ticker": "GILD",
-      "price": 173.35,
+      "price": 171.72,
       "gamma_flip": null,
-      "net_gamma": -45009.0,
+      "net_gamma": -46067.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Healthcare",
-      "market_cap": 215012704256,
+      "market_cap": 212990935040,
       "gamma_profile": []
     },
     {
       "ticker": "HAS",
-      "price": 114.04,
+      "price": 117.08,
       "gamma_flip": null,
-      "net_gamma": 14195.0,
+      "net_gamma": 14931.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Consumer Cyclical",
-      "market_cap": 15949930496,
+      "market_cap": 16375112704,
+      "gamma_profile": []
+    },
+    {
+      "ticker": "HCA",
+      "price": 466.82,
+      "gamma_flip": null,
+      "net_gamma": 4405.0,
+      "distance_pct": null,
+      "above_flip": null,
+      "sector": "Healthcare",
+      "market_cap": 97515200512,
       "gamma_profile": [
         {
-          "strike": 97.5,
-          "net_gamma_exp": 12688.19
+          "strike": 400.0,
+          "net_gamma_exp": 2290.23
         }
       ]
     },
     {
-      "ticker": "HCA",
-      "price": 475.12,
-      "gamma_flip": null,
-      "net_gamma": 2972.0,
-      "distance_pct": null,
-      "above_flip": null,
-      "sector": "Healthcare",
-      "market_cap": 99249004544,
-      "gamma_profile": []
-    },
-    {
       "ticker": "GS",
-      "price": 801.5,
+      "price": 806.23,
       "gamma_flip": null,
-      "net_gamma": 52278.0,
+      "net_gamma": 50680.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Financial Services",
-      "market_cap": 231180320768,
+      "market_cap": 232544616448,
       "gamma_profile": []
     },
     {
       "ticker": "HSY",
-      "price": 182.16,
+      "price": 183.56,
       "gamma_flip": null,
-      "net_gamma": 55273.0,
+      "net_gamma": 56906.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Consumer Defensive",
-      "market_cap": 36610588672,
+      "market_cap": 36891959296,
       "gamma_profile": [
         {
           "strike": 195.0,
-          "net_gamma_exp": -2331.9
+          "net_gamma_exp": -2215.14
         }
       ]
     },
     {
-      "ticker": "HPE",
-      "price": 43.97,
+      "ticker": "HD",
+      "price": 348.43,
       "gamma_flip": null,
-      "net_gamma": 4971.0,
+      "net_gamma": -1067.0,
       "distance_pct": null,
       "above_flip": null,
-      "sector": "Technology",
-      "market_cap": 57864519680,
+      "sector": "Consumer Cyclical",
+      "market_cap": 347681652736,
       "gamma_profile": []
     },
     {
       "ticker": "HRL",
-      "price": 19.84,
+      "price": 19.4,
       "gamma_flip": null,
-      "net_gamma": 2343.0,
+      "net_gamma": 1518.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Consumer Defensive",
-      "market_cap": 10919540736,
+      "market_cap": 10677373952,
       "gamma_profile": []
     },
     {
       "ticker": "HWM",
-      "price": 227.48,
+      "price": 229.01,
       "gamma_flip": null,
-      "net_gamma": 11103.0,
+      "net_gamma": 11271.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Industrials",
-      "market_cap": 90459807744,
+      "market_cap": 91068227584,
       "gamma_profile": []
     },
     {
       "ticker": "HBAN",
-      "price": 14.06,
+      "price": 14.03,
       "gamma_flip": null,
-      "net_gamma": 250040.0,
+      "net_gamma": 246023.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Financial Services",
-      "market_cap": 28336345088,
+      "market_cap": 28275881984,
       "gamma_profile": [
         {
           "strike": 12.0,
-          "net_gamma_exp": -58281.16
+          "net_gamma_exp": -59172.14
         }
       ]
     },
     {
       "ticker": "HII",
-      "price": 306.53,
+      "price": 306.52,
       "gamma_flip": null,
-      "net_gamma": 2351.0,
+      "net_gamma": 532.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Industrials",
-      "market_cap": 12079139840,
+      "market_cap": 12078744576,
+      "gamma_profile": []
+    },
+    {
+      "ticker": "HPQ",
+      "price": 31.19,
+      "gamma_flip": null,
+      "net_gamma": -9314.0,
+      "distance_pct": null,
+      "above_flip": null,
+      "sector": "Technology",
+      "market_cap": 27628525568,
       "gamma_profile": []
     },
     {
       "ticker": "IDXX",
-      "price": 718.38,
+      "price": 722.32,
       "gamma_flip": null,
-      "net_gamma": -1775.0,
+      "net_gamma": -1713.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Healthcare",
-      "market_cap": 56598474752,
+      "market_cap": 56908894208,
       "gamma_profile": []
     },
     {
       "ticker": "INCY",
-      "price": 120.11,
+      "price": 116.84,
       "gamma_flip": null,
-      "net_gamma": 7430.0,
+      "net_gamma": 10888.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Healthcare",
-      "market_cap": 24482320384,
+      "market_cap": 23815788544,
       "gamma_profile": []
     },
     {
       "ticker": "IR",
-      "price": 88.21,
+      "price": 87.48,
       "gamma_flip": null,
-      "net_gamma": 12488.0,
+      "net_gamma": 14165.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Industrials",
-      "market_cap": 33874384896,
-      "gamma_profile": []
-    },
-    {
-      "ticker": "IBM",
-      "price": 268.08,
-      "gamma_flip": null,
-      "net_gamma": -9833.0,
-      "distance_pct": null,
-      "above_flip": null,
-      "sector": "Technology",
-      "market_cap": 253367975936,
+      "market_cap": 33594050560,
       "gamma_profile": []
     },
     {
       "ticker": "ICE",
-      "price": 178.01,
+      "price": 181.1,
       "gamma_flip": null,
-      "net_gamma": 2701.0,
+      "net_gamma": 4159.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Financial Services",
-      "market_cap": 99482386432,
+      "market_cap": 101209268224,
       "gamma_profile": [
         {
           "strike": 190.0,
-          "net_gamma_exp": -1175.07
+          "net_gamma_exp": -1114.82
         }
       ]
     },
     {
       "ticker": "IP",
-      "price": 32.05,
+      "price": 30.75,
       "gamma_flip": null,
-      "net_gamma": 2691608.0,
+      "net_gamma": 2293347.0,
       "distance_pct": null,
       "above_flip": null,
       "sector": "Consumer Cyclical",
-      "market_cap": 16973760512,
+      "market_cap": 16285278208,
       "gamma_profile": [
         {
+          "strike": 27.0,
+          "net_gamma_exp": -7627.33
+        },
+        {
           "strike": 27.5,
-          "net_gamma_exp": -295747.55
+          "net_gamma_exp": -408129.31
         },
         {
           "strike": 28.0,
-          "net_gamma_exp": -22987.14
+          "net_gamma_exp": -34931.32
         },
         {
           "strike": 29.0,
-          "net_gamma_exp": -56733.67999999999
+          "net_gamma_exp": -94059.31
         },
         {
           "strike": 30.0,
-          "net_gamma_exp": -851303.37
+          "net_gamma_exp": -1575446.8199999998
         },
         {
           "strike": 31.0,
-          "net_gamma_exp": -61861.25
+          "net_gamma_exp": -158471.46
         },
         {
           "strike": 32.0,
-          "net_gamma_exp": -87207.27
+          "net_gamma_exp": 11628.119999999999
         },
         {
           "strike": 32.5,
-          "net_gamma_exp": -1683086.86
+          "net_gamma_exp": 268140.54000000004
         },
         {
           "strike": 33.0,
-          "net_gamma_exp": 418269.63
+          "net_gamma_exp": 276351.45999999996
         },
         {
           "strike": 34.0,
-          "net_gamma_exp": 89607.06
+          "net_gamma_exp": 66494.70999999999
         },
         {
           "strike": 35.0,
-          "net_gamma_exp": 4267289.88
-        },
-        {
-          "strike": 36.0,
-          "net_gamma_exp": 143043.87000000002
+          "net_gamma_exp": 3202342.36
         }
       ]
     },
     {
-      "ticker": "INTU",
-      "price": 273.77,
-      "gamma_flip": null,
-      "net_gamma": 36224.0,
-      "distance_pct": null,
-      "above_flip": null,
-      "sector": "Technology",
-      "market_cap": 72130002944,
-      "gamma_profile": []
-    },
-    {
-      "ticker": "ISRG",
-      "price": 419.33,
-      "gamma_flip": null,
-      "net_gamma": 26190.0,
-      "distance_pct": null,
-      "above_flip": null,
-      "sector": "Healthcare",
-      "market_cap": 145358110720,
-      "gamma_profile": []
-    },
-    {
-      "ticker": "KEYS",
-      "price": 290.51,
-      "gamma_flip": null,
-      "net_gamma": 405.0,
-      "distance_pct": null,
-      "above_flip": null,
-      "sector": "Technology",
-      "market_cap": 49357651968,
-      "gamma_profile": []
-    },
-    {
-      "ticker": "JNJ",
-      "price": 267.91,
-      "gamma_flip": null,
-      "net_gamma": -12843.0,
-      "distance_pct": null,
-      "above_flip": null,
-      "sector": "Healthcare",
-      "market_cap": 644942528512,
-      "gamma_profile": []
-    },
-    {
       "ticker": "CTVA",
-      "price": 8.01,
+      "price": 7.78,
       "gamma_flip": 115.0,
-      "net_gamma": 212.0,
-      "distance_pct": -1335.71,
+      "net_gamma": 210.0,
+      "distance_pct": -1378.15,
       "above_flip": false,
       "sector": "Basic Materials",
-      "market_cap": 5345257472,
+      "market_cap": 5191773184,
       "gamma_profile": []
     },
     {
       "ticker": "CMG",
-      "price": 38.46,
+      "price": 38.15,
       "gamma_flip": 1540.0,
-      "net_gamma": 171761.0,
-      "distance_pct": -3904.16,
+      "net_gamma": 202616.0,
+      "distance_pct": -3936.7,
       "above_flip": false,
       "sector": "Consumer Cyclical",
-      "market_cap": 48650936320,
+      "market_cap": 48258797568,
       "gamma_profile": []
     }
   ]
